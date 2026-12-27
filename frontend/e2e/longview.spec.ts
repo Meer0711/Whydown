@@ -24,6 +24,7 @@ const recent = () => {
 
 test("the long charts start with an honest empty page and an example month", async ({ page }) => {
   await page.getByRole("button", { name: /Fernhollow.*Orders fail/ }).click();
+  await expect(page.locator("h1")).toHaveText("Fernhollow Market");
   await page.locator("#nav-trends").click();
   await expect(page.locator("#no-history")).toContainText("only 10 minutes");
   await accessible(page);

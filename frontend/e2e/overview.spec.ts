@@ -28,9 +28,11 @@ test("upload a broken day, find the cause, fix it, upload a new day, see that it
   await page.locator("#check-files").setInputFiles(files("fernhollow-after-the-fix"));
   await page.locator("#skip").click();
   await expect(page.locator(".checked")).toContainText("The fix worked. The problem no longer shows.");
-  await page.locator("#nav-history").click();
-  await expect(page.locator("main")).toContainText("A new update broke Stock room");
-  await expect(page.locator("main select").nth(1)).toHaveValue("done"); // the old one is closed by itself
+  await expect(async () => { // the old one is closed by itself, a moment later
+    await page.locator("#overview").click();
+    await page.locator("#nav-history").click();
+    await expect(page.locator("main select").nth(1)).toHaveValue("done", { timeout: 2_000 });
+  }).toPass({ timeout: 15_000 });
   // The company now shows its newest data, also after a reload.
   await page.locator("#overview").click();
   await expect(page.locator(".kpis .good")).toBeVisible();

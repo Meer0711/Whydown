@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { type Actions, useStore } from "../store";
 import type { Follow, History, Memory } from "../types";
 import { Past } from "./Answer";
@@ -10,10 +10,17 @@ const SHOW = { all: "All", ...STATES };
 function Handling({ memory, actions, onChange }: { memory: Memory; actions: Actions; onChange: (m: Memory) => void }) {
   const [owner, setOwner] = useState(memory.owner ?? "");
   const [problem, setProblem] = useState("");
+  // Shown at once and sent one after another, so a quick second change never undoes the first.
+  const last = useRef<Promise<void>>(Promise.resolve());
   const save = (state: Follow, who: string) => {
-    if (state === memory.state && who === memory.owner) return;
+    if (state === (memory.state ?? "open") && who === (memory.owner ?? "")) return;
+    const before = memory;
     setProblem("");
-    actions.backend.follow_up(memory.incident, state, who).then((m) => { onChange(m); void actions.refreshSets(); }, (e: Error) => setProblem(e.message));
+    onChange({ ...memory, state, owner: who });
+    last.current = last.current.then(() => actions.backend.follow_up(memory.incident, state, who)).then(
+      () => { void actions.refreshSets(); },
+      (e: Error) => { setProblem(e.message); setOwner(before.owner ?? ""); onChange(before); },
+    );
   };
   return (
     <div className="handling">

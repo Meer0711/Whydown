@@ -111,12 +111,18 @@ test("sign up by email, forget the password, and delete everything", async ({ pa
   await page.locator("#skip").click();
   await expect(page.locator("#right")).toBeVisible();
   await page.locator("#nav-history").click();
+  await page.route("**/follow", async (route) => { await new Promise((r) => setTimeout(r, 800)); await route.continue(); }); // a slow line
   await page.getByLabel(/^Progress of/).first().selectOption("working");
   await page.getByLabel(/^Who looks after/).first().fill("Ana");
   await page.getByLabel(/^Who looks after/).first().blur();
   await accessible(page);
   await page.getByRole("button", { name: "Being fixed" }).click();
   await expect(page.locator(".past li")).toHaveCount(1);
+  await page.waitForTimeout(2_000); // both changes have arrived by now
+  await page.locator("#overview").click();
+  await page.locator("#nav-history").click();
+  await expect(page.getByLabel(/^Progress of/).first()).toHaveValue("working");
+  await expect(page.getByLabel(/^Who looks after/).first()).toHaveValue("Ana");
   await page.locator("#alerts").click();
   await expect(page.locator(".drop")).toContainText("A new update broke Stock room");
   await accessible(page);
