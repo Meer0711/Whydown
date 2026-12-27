@@ -2,6 +2,8 @@
 
 **Find out why an online service is down, explained in plain English.**
 
+**[Try the live demo](https://getwhydown.vercel.app)** (recorded examples, no account needed)
+
 When a website breaks, many alarms go off at once, but usually only one part is at fault. Whydown checks the parts one by one, follows the evidence to the source, and explains it so that anyone can understand. A person approves the fix.
 
 ![The 3D shop model with the faulty part in red](docs/screenshot.png)
