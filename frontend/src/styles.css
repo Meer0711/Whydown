@@ -61,6 +61,16 @@ kbd { font: inherit; font-size: 12px; border: 1px solid var(--line); border-radi
 .sidebar svg { width: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .sidebar > .link, .fold { align-self: stretch; text-align: start; padding: 8px 12px; color: var(--quiet); text-decoration: none; border: 0; }
 .fold { font-size: 14px; position: relative; }
+.what { margin: 12px 0 6px; padding: 12px 12px 0; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.45; color: var(--quiet); display: grid; gap: 8px; }
+.what strong { color: var(--ink); font-weight: 600; }
+.sidebar > #about { margin: 0 12px 6px; }
+.sidebar.narrow .what, .sidebar.narrow #about { display: none; }
+.sidebar { overflow-y: auto; }
+#about-title { outline: none; }
+.method { margin: 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 12px; }
+.method li { counter-increment: step; position: relative; padding-left: 34px; }
+.method li::before { content: counter(step); position: absolute; left: 0; top: 1px; width: 23px; height: 23px; border-radius: 50%; background: var(--tint); color: var(--blue); font-size: 14px; font-weight: 600; display: grid; place-content: center; }
+.method strong { display: block; }
 .narrow { flex-basis: 68px; }
 .narrow nav span { display: none; }
 .narrow .name { font-size: 0; }
@@ -390,6 +400,8 @@ textarea { font: inherit; color: inherit; width: 100%; background: var(--paper);
   .sidebar.open { transform: none; visibility: visible; }
   .fold { display: none; }
   .narrow nav span { display: inline; }
+  .sidebar.narrow .what { display: grid; }
+  .sidebar.narrow #about { display: block; }
   .narrow .name { font-size: 18px; }
   .narrow .name::before { content: none; }
   #menu { display: block; min-height: 44px; }

@@ -35,7 +35,7 @@ function Welcome({ actions }: { actions: Actions }) {
     <>
       <div className="title">
         <div><h1>Find out why a service is down</h1><p className="quiet">Whydown follows the clues from part to part, and explains the cause in plain English.{guest && " Try it with an example. You need no account for that."}</p></div>
-        {demo && <div className="row"><button id="try" className="main" disabled={busy || !options?.samples[0]} onClick={() => void actions.openSample(options!.samples[0]!.id)}>Try an example</button><a className="button" href={CODE} target="_blank" rel="noreferrer">See the code</a></div>}
+        {demo && <div className="row"><button id="try" className="main" disabled={busy || !options?.samples[0]} onClick={() => void actions.openSample(options!.samples[0]!.id)}>Try an example</button><button onClick={() => document.getElementById("about")?.click()}>How it works</button><a className="button" href={CODE} target="_blank" rel="noreferrer">See the code</a></div>}
         {guest && <div className="row"><button id="try" className="main" disabled={busy || !options?.samples[0]} onClick={() => void actions.openSample(options!.samples[0]!.id)}>Try an example</button><button id="sign-up" onClick={actions.signUp}>{account.open ? "Create a free account" : "Sign in"}</button></div>}
       </div>
       <div className="starts">

@@ -92,6 +92,91 @@ flowchart LR
 
 The investigator looks at everything, chooses a part, inspects it, and repeats until it can conclude. The reasoner decides where to look and what the clues mean. It can be the built-in rules or an AI model. Either way, a conclusion that quotes a clue nobody collected is rejected.
 
+## How it finds the cause without AI
+
+The built-in method uses no AI model. It is statistics plus following a chain of cause and effect, and every step can be checked by hand. The numbers below are from a real recorded outage of our test shop (*Fernhollow Market, orders fail*).
+
+**The gap to close:** monitoring says *what* is wrong in many places at once. It does not say *where it started*. In this outage five parts fail and the database shouts loudest, but the database is not to blame.
+
+### 1. What is normal, and what is it now?
+
+```
+normal = median of a healthy day, or of the first 40% of the data if there is none
+now    = median of the last 8 readings
+```
+
+The median is used instead of the average because one odd reading cannot move it. A part counts as
+
+| State | Rule |
+| --- | --- |
+| Failing | at least 4% of its requests fail |
+| Slow | `now / normal ≥ 1.5` for the response time |
+| Nearly full | at least 90% of its memory, processor, storage or connections is used |
+| No data | nothing was measured. Missing is never treated as zero |
+
+*Here:* Stock room's errors went from 0% to 100%. The database's connections went from 1.7% to 100%.
+
+### 2. When did it start?
+
+```
+threshold = (normal + now) / 2
+onset     = the first of 3 readings in a row past the threshold
+```
+
+Three in a row, so that a single spike does not count as the beginning.
+
+*Here:* the database was full at minute 5.2, and Stock room's errors began at 5.5.
+
+### 3. Follow the trouble to its source
+
+The parts and their calls form a graph. From a part in trouble, the search steps to the call below it that hurts most:
+
+```
+badness of a call = max( share of calls that fail, min((slowdown - 1) / 20, 0.5) )
+```
+
+*Here:* Website → Front door → Checkout → Stock room. Website, Front door and Checkout each fail only because something they call fails. That makes them victims, not suspects.
+
+### 4. Score the suspects
+
+Each kind of failure has clues that point to it, with fixed weights. For example, a recent update counts 2, and a matching programming error in the logs counts 2.5.
+
+```
+score = sum of the weights of the clues found
+        + 1.5 if nothing this part relies on is failing
+```
+
+A suspect needs at least 2 points. The full table is `_RULES` in [evidence_reasoner.py](backend/whydown/investigation/evidence_reasoner.py).
+
+| Suspect | Clues | Score |
+| --- | --- | --- |
+| Order database, no connections left | connections full 3 + log message 2.5 + 1.5 | **7.0** |
+| Stock room, a bad update | updated just before 2 + error in the logs 2.5 + 1.5 | **6.0** |
+| Product shelf, a bad update | error in the logs 2.5 + 1.5 | 4.0 |
+
+### 5. Cause or effect?
+
+The highest score alone would blame the database, and that is wrong. Connections do not open themselves: the parts that *use* a database open them. So if exactly one of those was changed shortly before the connections ran out (up to 10 minutes), that one is the cause and the full database is the effect.
+
+```
+minute 4.9   Stock room is updated
+minute 5.2   the database has no connections left
+minute 5.5   Stock room and Checkout start to fail
+```
+
+**Answer: the update broke Stock room.** That was the truth: the new version never closed its connections.
+
+### 6. How sure is it?
+
+```
+certainty = min( 0.55 + 0.05 × score + 0.04 × lead over the next suspect, 0.97 )
+          = 0.55 + 0.05 × 6.0 + 0.04 × (6.0 - 4.0) = 0.93
+```
+
+This number only sorts answers into strong, some and weak evidence. It is **not** a probability, so the app does not show it as one. Strong needs 0.85 or more *and* clues of at least two different kinds. This answer still says "some evidence", because it rests on one thing happening after another, which is a good clue but no proof.
+
+**Where the weights come from:** they were set by hand and tested on practice outages. They were not learned from real incidents. That is the biggest limit of this method, and why real outages are needed to improve it.
+
 | Folder | Job |
 | --- | --- |
 | `backend/whydown/domain` | The core ideas and interfaces. No framework code |
