@@ -4,6 +4,9 @@ import type {
   Account, Company, Diagnosis, Evidence, Health, Insight, JoinForm, Memory, Options, Outcome, Reply, SavedSet, Scenario, Service, ServiceState, Shop, Started, Step, TeamUpdate,
 } from "./types";
 
+/** Where the full app lives. The demo points there. */
+export const CODE = "https://github.com/Meer0711/Whydown";
+
 export type Stage = "overview" | "choose" | "bring" | "ready" | "watching" | "answer" | "fixed" | "history" | "site" | "account" | "legal" | "trends" | "chat";
 /** Who is looking: the same facts, with different things first. */
 export type ViewAs = "simple" | "business" | "engineer";

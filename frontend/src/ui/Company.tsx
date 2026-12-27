@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { type Actions, useStore } from "../store";
+import { type Actions, CODE, useStore } from "../store";
 import type { Service, TeamUpdate, Warning } from "../types";
 import { LiveSetup } from "./Live";
 
@@ -31,12 +31,13 @@ export function Bring({ actions }: { actions: Actions }) {
     <>
       <h1>Use your company’s data</h1>
       <p>The map is drawn from your own data, so it shows only the parts you have. Choose the way that suits you.</p>
+      {actions.backend.recorded && <p className="fresh slow"><span><strong>This demo has no server.</strong> It cannot read your data. This page shows how the <a href={CODE} target="_blank" rel="noreferrer">full app</a> does it.</span></p>}
       <section>
         <h2>Upload files</h2>
         <p>The quickest start. Export the last hour from your monitoring tool as CSV files. Only <code>metrics.csv</code> is required. Add <code>normal.csv</code> from a healthy day for the best answers.</p>
         <label htmlFor="company-name">Company name<input id="company-name" value={name} maxLength={60} onChange={(e) => setName(e.target.value)} /></label>
         <label className="pick">{busy ? "Reading your files" : "Choose files"}
-          <input id="files" type="file" multiple accept=".csv,.json" disabled={busy} onChange={(e) => { void read(e.target.files); e.target.value = ""; }} />
+          <input id="files" type="file" multiple accept=".csv,.json" disabled={busy || actions.backend.recorded} onChange={(e) => { void read(e.target.files); e.target.value = ""; }} />
         </label>
         {first && !actions.backend.recorded && (
           <p className="quiet">Examples to copy: {["services", "calls", "metrics", "logs", "changes"].map((f, i) => (

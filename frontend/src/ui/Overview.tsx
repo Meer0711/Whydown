@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { type Actions, healthOf, saved, useStore } from "../store";
+import { type Actions, healthOf, saved, useStore, CODE } from "../store";
 import type { History, LongSum, Overview, PartDetails } from "../types";
 import { Past } from "./Answer";
 import { LineChart } from "./Chart";
@@ -30,18 +30,20 @@ export function OverviewPage({ actions }: { actions: Actions }) {
 
 function Welcome({ actions }: { actions: Actions }) {
   const { options, busy, account } = useStore();
-  const guest = account?.accounts && !account.signed_in;
+  const guest = account?.accounts && !account.signed_in, demo = actions.backend.recorded;
   return (
     <>
       <div className="title">
         <div><h1>Find out why a service is down</h1><p className="quiet">Whydown follows the clues from part to part, and explains the cause in plain English.{guest && " Try it with an example. You need no account for that."}</p></div>
+        {demo && <div className="row"><button id="try" className="main" disabled={busy || !options?.samples[0]} onClick={() => void actions.openSample(options!.samples[0]!.id)}>Try an example</button><a className="button" href={CODE} target="_blank" rel="noreferrer">See the code</a></div>}
         {guest && <div className="row"><button id="try" className="main" disabled={busy || !options?.samples[0]} onClick={() => void actions.openSample(options!.samples[0]!.id)}>Try an example</button><button id="sign-up" onClick={actions.signUp}>{account.open ? "Create a free account" : "Sign in"}</button></div>}
       </div>
       <div className="starts">
         <section className="card">
           <h2>Use your company’s data</h2>
-          <p>Upload CSV files from your monitoring, or connect it live. You get a map of your own parts.</p>
-          <button id="bring" className="main" onClick={actions.bring}>Add your data</button>
+          {demo
+            ? <><p>This is a demo with recorded examples. The full app also reads your own CSV files or live monitoring.</p><a className="button" href={CODE} target="_blank" rel="noreferrer">Get the full app</a></>
+            : <><p>Upload CSV files from your monitoring, or connect it live. You get a map of your own parts.</p><button id="bring" className="main" onClick={actions.bring}>Add your data</button></>}
         </section>
         <section className="card">
           <h2>Practise on a model shop</h2>
