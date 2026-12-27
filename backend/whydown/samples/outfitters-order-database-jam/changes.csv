@@ -1,0 +1,3 @@
+time,service,kind,summary
+2026-11-17T01:12:00Z,notifier,release,notifier 5.2.0: new text message layout
+2026-11-17T01:31:00Z,pricing,release,pricing 11.4.1: rounding fix

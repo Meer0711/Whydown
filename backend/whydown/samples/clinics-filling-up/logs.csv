@@ -1,0 +1,121 @@
+time,service,level,message
+2026-11-17T01:00:03.434953Z,reception-desk,INFO,GET /health 200
+2026-11-17T01:00:21.975135Z,records-db,INFO,token refreshed
+2026-11-17T01:01:14.049463Z,front-proxy,INFO,GET /health 200
+2026-11-17T01:01:32.179714Z,appointments,INFO,GET /health 200
+2026-11-17T01:02:17.671408Z,patient-portal,INFO,slow query sampled: 212ms
+2026-11-17T01:02:20.556317Z,reminder-queue,INFO,cache refreshed
+2026-11-17T01:02:21.839179Z,sign-in,INFO,GET /health 200
+2026-11-17T01:02:34.003143Z,sign-in,INFO,cache refreshed
+2026-11-17T01:04:53.256819Z,records-db,INFO,cache refreshed
+2026-11-17T01:05:00.270663Z,reception-desk,INFO,scheduled cleanup finished
+2026-11-17T01:06:06.717535Z,appointments,INFO,scheduled cleanup finished
+2026-11-17T01:06:14.029756Z,reminders,INFO,token refreshed
+2026-11-17T01:06:46.836263Z,reception-desk,INFO,token refreshed
+2026-11-17T01:07:35.782122Z,front-proxy,INFO,slow query sampled: 212ms
+2026-11-17T01:07:36.837774Z,sign-in,INFO,scheduled cleanup finished
+2026-11-17T01:08:18.167053Z,reminder-queue,INFO,slow query sampled: 212ms
+2026-11-17T01:08:18.195529Z,appointments,INFO,GET /health 200
+2026-11-17T01:09:14.043012Z,records-db,INFO,token refreshed
+2026-11-17T01:09:20.801867Z,reception-desk,INFO,cache refreshed
+2026-11-17T01:09:28.560609Z,patient-portal,INFO,token refreshed
+2026-11-17T01:10:26.935759Z,reminders,INFO,GET /health 200
+2026-11-17T01:10:28.299282Z,test-results,INFO,scheduled cleanup finished
+2026-11-17T01:11:17.285003Z,reception-desk,INFO,cache refreshed
+2026-11-17T01:11:28.939144Z,doctor-rosters,INFO,slow query sampled: 212ms
+2026-11-17T01:12:20.872679Z,video-visits,INFO,cache refreshed
+2026-11-17T01:13:00.249893Z,video-visits,INFO,GET /health 200
+2026-11-17T01:13:26.804920Z,front-proxy,INFO,slow query sampled: 212ms
+2026-11-17T01:13:36.856568Z,video-visits,INFO,token refreshed
+2026-11-17T01:15:45.447469Z,patient-portal,INFO,token refreshed
+2026-11-17T01:16:25.139219Z,reminders,INFO,GET /health 200
+2026-11-17T01:16:42.304863Z,sign-in,INFO,GET /health 200
+2026-11-17T01:18:24.160720Z,doctor-rosters,INFO,GET /health 200
+2026-11-17T01:18:36.301142Z,doctor-rosters,INFO,token refreshed
+2026-11-17T01:19:25.679289Z,doctor-rosters,INFO,scheduled cleanup finished
+2026-11-17T01:19:35.211141Z,reception-desk,INFO,token refreshed
+2026-11-17T01:20:00.073241Z,doctor-rosters,INFO,token refreshed
+2026-11-17T01:20:21.531726Z,video-visits,INFO,scheduled cleanup finished
+2026-11-17T01:20:50.248101Z,appointments,INFO,GET /health 200
+2026-11-17T01:21:10.475448Z,reception-desk,INFO,scheduled cleanup finished
+2026-11-17T01:21:34.588713Z,test-results,INFO,scheduled cleanup finished
+2026-11-17T01:21:52.123327Z,records-db,INFO,token refreshed
+2026-11-17T01:22:51.025399Z,test-results,INFO,GET /health 200
+2026-11-17T01:24:27.596285Z,reception-desk,INFO,GET /health 200
+2026-11-17T01:24:59.480293Z,reminders,INFO,GET /health 200
+2026-11-17T01:24:59.545636Z,test-results,INFO,slow query sampled: 212ms
+2026-11-17T01:25:01.053716Z,patient-portal,INFO,token refreshed
+2026-11-17T01:25:04.977505Z,reminder-queue,INFO,cache refreshed
+2026-11-17T01:25:13.156134Z,patient-portal,INFO,token refreshed
+2026-11-17T01:25:21.163230Z,patient-portal,INFO,slow query sampled: 212ms
+2026-11-17T01:25:50.298643Z,sign-in,INFO,slow query sampled: 212ms
+2026-11-17T01:26:08.823995Z,reception-desk,INFO,GET /health 200
+2026-11-17T01:26:09.150230Z,reception-desk,INFO,slow query sampled: 212ms
+2026-11-17T01:26:22.000693Z,sign-in,INFO,token refreshed
+2026-11-17T01:26:32.654034Z,reception-desk,INFO,GET /health 200
+2026-11-17T01:26:58.111170Z,appointments,INFO,cache refreshed
+2026-11-17T01:27:30.716307Z,test-results,INFO,slow query sampled: 212ms
+2026-11-17T01:28:30.702053Z,reminders,INFO,GET /health 200
+2026-11-17T01:28:33.050130Z,sign-in,INFO,cache refreshed
+2026-11-17T01:28:40.702659Z,records-db,INFO,slow query sampled: 212ms
+2026-11-17T01:28:46.122118Z,records-db,INFO,token refreshed
+2026-11-17T01:29:09.331515Z,test-results,INFO,scheduled cleanup finished
+2026-11-17T01:29:34.643803Z,patient-portal,INFO,GET /health 200
+2026-11-17T01:29:42.118422Z,doctor-rosters,INFO,scheduled cleanup finished
+2026-11-17T01:29:44.724414Z,reminders,INFO,GET /health 200
+2026-11-17T01:30:06.860499Z,patient-portal,INFO,slow query sampled: 212ms
+2026-11-17T01:30:10.248544Z,test-results,INFO,scheduled cleanup finished
+2026-11-17T01:30:12.407590Z,reminders,INFO,token refreshed
+2026-11-17T01:30:39.918905Z,doctor-rosters,INFO,slow query sampled: 212ms
+2026-11-17T01:31:18.758222Z,reminders,INFO,scheduled cleanup finished
+2026-11-17T01:32:50.977499Z,front-proxy,INFO,slow query sampled: 212ms
+2026-11-17T01:32:57.296900Z,video-visits,INFO,scheduled cleanup finished
+2026-11-17T01:33:25.574654Z,records-db,INFO,slow query sampled: 212ms
+2026-11-17T01:33:25.908303Z,reception-desk,INFO,scheduled cleanup finished
+2026-11-17T01:35:58.759186Z,reception-desk,INFO,scheduled cleanup finished
+2026-11-17T01:37:09.560997Z,reminders,INFO,slow query sampled: 212ms
+2026-11-17T01:37:09.836547Z,video-visits,INFO,GET /health 200
+2026-11-17T01:37:14.494627Z,reminder-queue,INFO,slow query sampled: 212ms
+2026-11-17T01:37:37.740054Z,records-db,INFO,cache refreshed
+2026-11-17T01:37:51.323170Z,patient-portal,INFO,cache refreshed
+2026-11-17T01:38:18.967555Z,appointments,INFO,cache refreshed
+2026-11-17T01:38:36.062788Z,reception-desk,INFO,token refreshed
+2026-11-17T01:39:04.978411Z,patient-portal,INFO,scheduled cleanup finished
+2026-11-17T01:39:23.073384Z,reminders,INFO,scheduled cleanup finished
+2026-11-17T01:40:04.240029Z,appointments,INFO,scheduled cleanup finished
+2026-11-17T01:40:04.296410Z,reception-desk,INFO,cache refreshed
+2026-11-17T01:40:09.593061Z,reminder-queue,INFO,GET /health 200
+2026-11-17T01:40:29.112811Z,reminder-queue,INFO,cache refreshed
+2026-11-17T01:40:39.557229Z,reminder-queue,INFO,scheduled cleanup finished
+2026-11-17T01:41:32.495164Z,reminders,INFO,token refreshed
+2026-11-17T01:42:19.622637Z,video-visits,INFO,GET /health 200
+2026-11-17T01:42:25.417426Z,reminders,INFO,scheduled cleanup finished
+2026-11-17T01:42:27.712304Z,video-visits,INFO,token refreshed
+2026-11-17T01:43:03.265343Z,sign-in,INFO,cache refreshed
+2026-11-17T01:43:56.889934Z,reminder-queue,INFO,token refreshed
+2026-11-17T01:44:14.210181Z,video-visits,INFO,cache refreshed
+2026-11-17T01:44:18.267484Z,front-proxy,INFO,token refreshed
+2026-11-17T01:44:43.686836Z,reception-desk,INFO,GET /health 200
+2026-11-17T01:45:19.373327Z,reminders,INFO,scheduled cleanup finished
+2026-11-17T01:45:24.065535Z,front-proxy,INFO,slow query sampled: 212ms
+2026-11-17T01:45:33.459184Z,reminder-queue,INFO,slow query sampled: 212ms
+2026-11-17T01:46:08.012353Z,patient-portal,INFO,slow query sampled: 212ms
+2026-11-17T01:47:09.040323Z,patient-portal,INFO,scheduled cleanup finished
+2026-11-17T01:48:41.589810Z,appointments,INFO,slow query sampled: 212ms
+2026-11-17T01:50:42.872734Z,doctor-rosters,INFO,token refreshed
+2026-11-17T01:51:09.827075Z,appointments,INFO,slow query sampled: 212ms
+2026-11-17T01:51:10.466173Z,front-proxy,INFO,slow query sampled: 212ms
+2026-11-17T01:51:29.266496Z,patient-portal,INFO,GET /health 200
+2026-11-17T01:52:37.349032Z,patient-portal,INFO,cache refreshed
+2026-11-17T01:52:42.805273Z,sign-in,INFO,cache refreshed
+2026-11-17T01:53:03.650918Z,front-proxy,INFO,token refreshed
+2026-11-17T01:53:25.713518Z,patient-portal,INFO,cache refreshed
+2026-11-17T01:53:35.866032Z,test-results,INFO,slow query sampled: 212ms
+2026-11-17T01:54:22.537466Z,front-proxy,INFO,cache refreshed
+2026-11-17T01:54:38.502272Z,video-visits,INFO,token refreshed
+2026-11-17T01:55:28.040143Z,front-proxy,INFO,GET /health 200
+2026-11-17T01:55:53.537385Z,records-db,INFO,cache refreshed
+2026-11-17T01:56:03.123207Z,reminders,INFO,slow query sampled: 212ms
+2026-11-17T01:56:44.262262Z,reminder-queue,INFO,token refreshed
+2026-11-17T01:56:55.954062Z,test-results,INFO,slow query sampled: 212ms
+2026-11-17T01:58:33.918051Z,reminder-queue,INFO,token refreshed

@@ -1,0 +1,13 @@
+id,name,kind,role
+patient-portal,Patient website,website,Where patients book and see results.
+reception-desk,Reception screens,website,Used by staff at the front desks.
+front-proxy,Entrance,gateway,Sends each request to the right place.
+sign-in,Sign-in,login,Checks who is a patient and who is staff.
+appointments,Appointments,calendar,Finds and books free times.
+doctor-rosters,Doctor rosters,calendar,Knows which doctor works when.
+video-visits,Video visits,video,Runs online consultations.
+test-results,Test results,files,Shows blood tests and scans.
+reminders,Reminders,message,Texts patients before a visit.
+reminder-queue,Reminder line,queue,Reminders waiting to be sent.
+records-db,Patient records,database,Keeps medical records safe.
+health-fund,Health fund,partner,An outside insurer that confirms cover.

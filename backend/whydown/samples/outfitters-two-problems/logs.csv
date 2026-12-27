@@ -1,0 +1,133 @@
+time,service,level,message
+2026-11-17T01:00:10.439586Z,warehouse,INFO,cache refreshed
+2026-11-17T01:00:32.588948Z,payments-adapter,INFO,GET /health 200
+2026-11-17T01:00:54.291991Z,pricing,INFO,GET /health 200
+2026-11-17T01:01:50.788323Z,orders,INFO,slow query sampled: 212ms
+2026-11-17T01:02:36.766727Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:03:29.713976Z,basket,INFO,token refreshed
+2026-11-17T01:04:41.981116Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:04:58.222821Z,fraud-check,INFO,token refreshed
+2026-11-17T01:05:02.448545Z,mobile-api,INFO,slow query sampled: 212ms
+2026-11-17T01:05:41.806365Z,mobile-api,INFO,GET /health 200
+2026-11-17T01:06:06.667298Z,gear-elastic,INFO,slow query sampled: 212ms
+2026-11-17T01:07:21.741500Z,range-finder,INFO,slow query sampled: 212ms
+2026-11-17T01:07:58.933686Z,fraud-check,INFO,token refreshed
+2026-11-17T01:09:10.680221Z,mobile-api,INFO,cache refreshed
+2026-11-17T01:09:21.603842Z,identity,INFO,slow query sampled: 212ms
+2026-11-17T01:09:23.134557Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:09:29.267002Z,orders-postgres,INFO,cache refreshed
+2026-11-17T01:09:53.349184Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:12:23.009566Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:13:34.392771Z,events-stream,INFO,slow query sampled: 212ms
+2026-11-17T01:13:48.716890Z,orders,INFO,token refreshed
+2026-11-17T01:14:24.604965Z,orders,INFO,token refreshed
+2026-11-17T01:14:25.469141Z,gear-elastic,INFO,token refreshed
+2026-11-17T01:14:56.183929Z,warehouse,INFO,GET /health 200
+2026-11-17T01:15:44.504137Z,identity,INFO,GET /health 200
+2026-11-17T01:16:34.232531Z,session-redis,INFO,cache refreshed
+2026-11-17T01:16:38.800037Z,basket,INFO,token refreshed
+2026-11-17T01:17:09.472726Z,orders,INFO,GET /health 200
+2026-11-17T01:17:27.486727Z,shipping-quotes,INFO,token refreshed
+2026-11-17T01:17:51.312820Z,identity,INFO,GET /health 200
+2026-11-17T01:17:55.791212Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:18:05.888007Z,www,INFO,cache refreshed
+2026-11-17T01:18:22.779586Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:18:28.176341Z,www,INFO,token refreshed
+2026-11-17T01:18:46.822744Z,events-stream,INFO,slow query sampled: 212ms
+2026-11-17T01:18:57.645681Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:19:05.348963Z,mobile-api,INFO,GET /health 200
+2026-11-17T01:19:19.239405Z,gear-elastic,INFO,GET /health 200
+2026-11-17T01:19:44.136996Z,shipping-quotes,INFO,slow query sampled: 212ms
+2026-11-17T01:20:05.086907Z,warehouse,INFO,token refreshed
+2026-11-17T01:20:21.588082Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:21:28.111533Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:21:37.280087Z,range-finder,INFO,token refreshed
+2026-11-17T01:21:47.324057Z,session-redis,INFO,token refreshed
+2026-11-17T01:22:28.029959Z,range-finder,INFO,token refreshed
+2026-11-17T01:22:50.954952Z,gear-elastic,INFO,slow query sampled: 212ms
+2026-11-17T01:23:38.316780Z,orders-postgres,INFO,cache refreshed
+2026-11-17T01:23:48.789258Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:23:58.650791Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:24:03.551715Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:25:25.723543Z,warehouse,INFO,cache refreshed
+2026-11-17T01:26:14.345201Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:26:16.276995Z,notifier,INFO,token refreshed
+2026-11-17T01:26:16.369822Z,warehouse,INFO,token refreshed
+2026-11-17T01:26:33.664953Z,range-finder,INFO,GET /health 200
+2026-11-17T01:26:38.352958Z,payments-adapter,INFO,cache refreshed
+2026-11-17T01:26:52.998269Z,range-finder,INFO,token refreshed
+2026-11-17T01:26:53.475975Z,session-redis,INFO,GET /health 200
+2026-11-17T01:27:46.552471Z,payments-adapter,INFO,cache refreshed
+2026-11-17T01:27:58.484940Z,mobile-api,INFO,GET /health 200
+2026-11-17T01:28:21.302052Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:28:44.183519Z,warehouse,INFO,slow query sampled: 212ms
+2026-11-17T01:29:00Z,pricing,ERROR,Unhandled exception in apply_discounts: division by zero
+2026-11-17T01:29:39.163076Z,session-redis,INFO,slow query sampled: 212ms
+2026-11-17T01:29:58.408246Z,range-finder,INFO,scheduled cleanup finished
+2026-11-17T01:30:00Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:30:22.898362Z,pricing,ERROR,Unhandled exception in apply_discounts: division by zero
+2026-11-17T01:30:24.942353Z,warehouse,INFO,token refreshed
+2026-11-17T01:30:50.154702Z,identity,INFO,cache refreshed
+2026-11-17T01:31:00Z,shipping-quotes,ERROR,GET https://courier-api.example/quotes: context deadline exceeded
+2026-11-17T01:31:09.015024Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:31:14.134031Z,edge-gateway,INFO,cache refreshed
+2026-11-17T01:31:23.852613Z,orders,INFO,token refreshed
+2026-11-17T01:31:27.399471Z,gear-elastic,INFO,slow query sampled: 212ms
+2026-11-17T01:31:58.832339Z,pricing,ERROR,Unhandled exception in apply_discounts: division by zero
+2026-11-17T01:32:07.470116Z,gear-elastic,INFO,cache refreshed
+2026-11-17T01:32:10.070883Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:32:18.469935Z,shipping-quotes,INFO,token refreshed
+2026-11-17T01:32:35.221749Z,mobile-api,INFO,cache refreshed
+2026-11-17T01:32:38.580976Z,orders-postgres,INFO,slow query sampled: 212ms
+2026-11-17T01:32:56.769707Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:33:03.405663Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:33:46.019166Z,shipping-quotes,ERROR,GET https://courier-api.example/quotes: context deadline exceeded
+2026-11-17T01:33:50.914712Z,shipping-quotes,ERROR,GET https://courier-api.example/quotes: context deadline exceeded
+2026-11-17T01:33:59.158285Z,edge-gateway,INFO,GET /health 200
+2026-11-17T01:34:29.231953Z,events-stream,INFO,cache refreshed
+2026-11-17T01:34:59.103385Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:35:06.809971Z,pricing,ERROR,Unhandled exception in apply_discounts: division by zero
+2026-11-17T01:36:27.038283Z,orders-postgres,INFO,scheduled cleanup finished
+2026-11-17T01:36:35.997132Z,notifier,INFO,token refreshed
+2026-11-17T01:37:12.557130Z,shipping-quotes,ERROR,GET https://courier-api.example/quotes: context deadline exceeded
+2026-11-17T01:37:28.690852Z,identity,INFO,cache refreshed
+2026-11-17T01:37:29.360994Z,warehouse,INFO,slow query sampled: 212ms
+2026-11-17T01:37:55.761687Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:38:36.306723Z,www,INFO,GET /health 200
+2026-11-17T01:38:43.633140Z,pricing,INFO,cache refreshed
+2026-11-17T01:39:20.594742Z,www,INFO,cache refreshed
+2026-11-17T01:39:41.142032Z,edge-gateway,INFO,cache refreshed
+2026-11-17T01:39:46.003899Z,payments-adapter,INFO,slow query sampled: 212ms
+2026-11-17T01:40:26.196361Z,events-stream,INFO,token refreshed
+2026-11-17T01:40:38.809759Z,www,INFO,token refreshed
+2026-11-17T01:41:05.216239Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:41:19.679861Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:41:24.510832Z,mobile-api,INFO,scheduled cleanup finished
+2026-11-17T01:41:38.113040Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:41:46.295131Z,fraud-check,INFO,scheduled cleanup finished
+2026-11-17T01:42:39.305674Z,orders,INFO,slow query sampled: 212ms
+2026-11-17T01:43:07.435475Z,pricing,INFO,token refreshed
+2026-11-17T01:43:40.192595Z,orders,INFO,GET /health 200
+2026-11-17T01:44:13.448423Z,range-finder,INFO,cache refreshed
+2026-11-17T01:44:47.559094Z,gear-elastic,INFO,scheduled cleanup finished
+2026-11-17T01:45:30.669997Z,notifier,INFO,slow query sampled: 212ms
+2026-11-17T01:46:11.984999Z,session-redis,INFO,token refreshed
+2026-11-17T01:46:22.904084Z,events-stream,INFO,token refreshed
+2026-11-17T01:47:18.861510Z,fraud-check,INFO,scheduled cleanup finished
+2026-11-17T01:48:11.532346Z,range-finder,INFO,scheduled cleanup finished
+2026-11-17T01:48:20.104016Z,fraud-check,INFO,GET /health 200
+2026-11-17T01:48:29.233658Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:48:46.526654Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:51:32.427445Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:51:59.296955Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:52:17.000401Z,warehouse,INFO,scheduled cleanup finished
+2026-11-17T01:53:46.609161Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:53:53.734783Z,gear-elastic,INFO,slow query sampled: 212ms
+2026-11-17T01:54:08.910222Z,payments-adapter,INFO,GET /health 200
+2026-11-17T01:54:24.597051Z,gear-elastic,INFO,cache refreshed
+2026-11-17T01:55:28.753316Z,session-redis,INFO,GET /health 200
+2026-11-17T01:56:29.592857Z,pricing,INFO,cache refreshed
+2026-11-17T01:56:37.428526Z,warehouse,INFO,token refreshed
+2026-11-17T01:57:22.365895Z,basket,INFO,cache refreshed
+2026-11-17T01:57:29.924837Z,session-redis,INFO,cache refreshed
+2026-11-17T01:57:39.330195Z,mobile-api,INFO,slow query sampled: 212ms

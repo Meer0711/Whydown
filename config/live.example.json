@@ -1,0 +1,14 @@
+{
+  "name": "Our online store",
+  "prometheus_url": "http://prometheus:9090",
+  "loki_url": "http://loki:3100",
+  "queries": {
+    "memory": "replace with a query that returns memory use in percent, grouped by service_name",
+    "connections": "optional: database connections in use, in percent, grouped by service_name"
+  },
+  "services": [
+    { "id": "www", "name": "Website", "kind": "website", "role": "Where customers browse." },
+    { "id": "orders-postgres", "name": "Order database", "kind": "database", "role": "Keeps every order." },
+    { "id": "courier-api", "name": "Courier", "kind": "partner", "role": "Delivers our parcels." }
+  ]
+}

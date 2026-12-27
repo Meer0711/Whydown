@@ -1,0 +1,129 @@
+time,service,level,message
+2026-11-17T01:00:24.548928Z,pricing,INFO,cache refreshed
+2026-11-17T01:00:43.740555Z,gear-elastic,INFO,GET /health 200
+2026-11-17T01:00:44.089932Z,identity,INFO,cache refreshed
+2026-11-17T01:01:15.457318Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:01:59.155415Z,basket,INFO,token refreshed
+2026-11-17T01:02:10.374098Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:02:34.164821Z,session-redis,INFO,cache refreshed
+2026-11-17T01:03:22.453333Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:03:50.255639Z,pricing,INFO,GET /health 200
+2026-11-17T01:04:15.176087Z,range-finder,INFO,GET /health 200
+2026-11-17T01:04:26.678641Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:04:48.751733Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:05:02.907327Z,basket,INFO,GET /health 200
+2026-11-17T01:06:16.304970Z,orders,INFO,slow query sampled: 212ms
+2026-11-17T01:06:30.537248Z,orders-postgres,INFO,slow query sampled: 212ms
+2026-11-17T01:06:38.481293Z,warehouse,INFO,scheduled cleanup finished
+2026-11-17T01:07:25.161076Z,basket,INFO,cache refreshed
+2026-11-17T01:07:25.513027Z,payments-adapter,INFO,slow query sampled: 212ms
+2026-11-17T01:08:48.597171Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:09:10.088524Z,edge-gateway,INFO,cache refreshed
+2026-11-17T01:09:39.029387Z,range-finder,INFO,slow query sampled: 212ms
+2026-11-17T01:11:04.657585Z,session-redis,INFO,GET /health 200
+2026-11-17T01:12:00.448574Z,www,INFO,GET /health 200
+2026-11-17T01:12:21.806790Z,notifier,INFO,slow query sampled: 212ms
+2026-11-17T01:13:10.704289Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:13:45.794130Z,range-finder,INFO,cache refreshed
+2026-11-17T01:14:58.346094Z,mobile-api,INFO,cache refreshed
+2026-11-17T01:15:15.170853Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:15:19.279992Z,identity,INFO,cache refreshed
+2026-11-17T01:15:27.727784Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:15:31.236045Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:15:41.098534Z,orders-postgres,INFO,slow query sampled: 212ms
+2026-11-17T01:16:01.218934Z,orders,INFO,GET /health 200
+2026-11-17T01:16:57.626703Z,notifier,INFO,token refreshed
+2026-11-17T01:18:06.659438Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:18:21.062503Z,range-finder,INFO,GET /health 200
+2026-11-17T01:18:23.693854Z,edge-gateway,INFO,GET /health 200
+2026-11-17T01:18:26.518719Z,session-redis,INFO,cache refreshed
+2026-11-17T01:18:50.880266Z,basket,INFO,GET /health 200
+2026-11-17T01:19:02.448954Z,orders,INFO,cache refreshed
+2026-11-17T01:19:19.731476Z,notifier,INFO,cache refreshed
+2026-11-17T01:19:58.136403Z,warehouse,INFO,GET /health 200
+2026-11-17T01:20:10.310618Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:20:11.031071Z,orders,INFO,token refreshed
+2026-11-17T01:20:56.626360Z,shipping-quotes,INFO,token refreshed
+2026-11-17T01:20:57.542083Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:21:04.903391Z,orders-postgres,INFO,cache refreshed
+2026-11-17T01:21:52.844795Z,basket,INFO,GET /health 200
+2026-11-17T01:21:57.930358Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:23:25.805901Z,warehouse,INFO,GET /health 200
+2026-11-17T01:23:40.202009Z,pricing,INFO,cache refreshed
+2026-11-17T01:24:35.925496Z,gear-elastic,INFO,scheduled cleanup finished
+2026-11-17T01:25:14.061667Z,identity,INFO,GET /health 200
+2026-11-17T01:25:39.790422Z,gear-elastic,INFO,cache refreshed
+2026-11-17T01:26:16.473246Z,mobile-api,INFO,GET /health 200
+2026-11-17T01:26:45.352523Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:27:16.547709Z,basket,INFO,cache refreshed
+2026-11-17T01:27:26.387225Z,orders-postgres,INFO,GET /health 200
+2026-11-17T01:27:34.524260Z,gear-elastic,INFO,cache refreshed
+2026-11-17T01:27:37.418740Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:27:40.400737Z,session-redis,INFO,token refreshed
+2026-11-17T01:28:00Z,pricing,ERROR,Traceback (most recent call last): KeyError: 'member_tier' in apply_discounts
+2026-11-17T01:28:10.286646Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:28:43.536963Z,notifier,INFO,token refreshed
+2026-11-17T01:28:46.417861Z,warehouse,INFO,token refreshed
+2026-11-17T01:29:00Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:30:36.262607Z,warehouse,INFO,slow query sampled: 212ms
+2026-11-17T01:30:54.413989Z,pricing,ERROR,Traceback (most recent call last): KeyError: 'member_tier' in apply_discounts
+2026-11-17T01:31:12.162937Z,session-redis,INFO,token refreshed
+2026-11-17T01:31:36.333298Z,payments-adapter,INFO,slow query sampled: 212ms
+2026-11-17T01:31:39.792935Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:31:54.888870Z,pricing,INFO,GET /health 200
+2026-11-17T01:32:06.701220Z,fraud-check,INFO,GET /health 200
+2026-11-17T01:32:26.205870Z,orders-postgres,INFO,GET /health 200
+2026-11-17T01:32:27.488425Z,fraud-check,INFO,slow query sampled: 212ms
+2026-11-17T01:32:38.412987Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:32:39.430673Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:32:46.785245Z,pricing,ERROR,Traceback (most recent call last): KeyError: 'member_tier' in apply_discounts
+2026-11-17T01:33:20.025342Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:33:23.950006Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:33:36.031716Z,pricing,INFO,GET /health 200
+2026-11-17T01:33:41.106003Z,pricing,ERROR,Traceback (most recent call last): KeyError: 'member_tier' in apply_discounts
+2026-11-17T01:34:16.206420Z,mobile-api,INFO,scheduled cleanup finished
+2026-11-17T01:34:17.935796Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:34:36.084651Z,orders,INFO,token refreshed
+2026-11-17T01:34:54.114037Z,events-stream,INFO,slow query sampled: 212ms
+2026-11-17T01:35:10.019967Z,payments-adapter,INFO,GET /health 200
+2026-11-17T01:35:29.865274Z,www,INFO,token refreshed
+2026-11-17T01:35:37.254196Z,warehouse,INFO,token refreshed
+2026-11-17T01:36:24.187263Z,basket,ERROR,price lookup returned 500
+2026-11-17T01:36:53.476901Z,mobile-api,INFO,scheduled cleanup finished
+2026-11-17T01:37:39.410333Z,identity,INFO,cache refreshed
+2026-11-17T01:38:11.272242Z,fraud-check,INFO,slow query sampled: 212ms
+2026-11-17T01:39:20.548456Z,warehouse,INFO,scheduled cleanup finished
+2026-11-17T01:39:39.312010Z,payments-adapter,INFO,slow query sampled: 212ms
+2026-11-17T01:40:00.023891Z,pricing,INFO,token refreshed
+2026-11-17T01:40:50.886391Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:41:32.541371Z,orders-postgres,INFO,scheduled cleanup finished
+2026-11-17T01:41:35.592891Z,payments-adapter,INFO,cache refreshed
+2026-11-17T01:41:45.004551Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:42:11.076404Z,edge-gateway,INFO,token refreshed
+2026-11-17T01:42:16.654226Z,session-redis,INFO,GET /health 200
+2026-11-17T01:42:19.933018Z,payments-adapter,INFO,scheduled cleanup finished
+2026-11-17T01:42:50.110541Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:42:55.247564Z,edge-gateway,INFO,scheduled cleanup finished
+2026-11-17T01:43:28.367666Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:44:05.192715Z,fraud-check,INFO,GET /health 200
+2026-11-17T01:44:37.948623Z,identity,INFO,token refreshed
+2026-11-17T01:44:52.592593Z,mobile-api,INFO,slow query sampled: 212ms
+2026-11-17T01:45:28.777326Z,warehouse,INFO,GET /health 200
+2026-11-17T01:45:59.603780Z,orders,INFO,GET /health 200
+2026-11-17T01:47:09.441389Z,orders,INFO,GET /health 200
+2026-11-17T01:47:56.678704Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:49:02.445443Z,www,INFO,cache refreshed
+2026-11-17T01:49:03.075333Z,notifier,INFO,GET /health 200
+2026-11-17T01:49:05.581437Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:49:08.652487Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:49:12.870160Z,events-stream,INFO,cache refreshed
+2026-11-17T01:49:17.775654Z,session-redis,INFO,token refreshed
+2026-11-17T01:49:48.249397Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:50:30.637565Z,gear-elastic,INFO,cache refreshed
+2026-11-17T01:52:56.590464Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:56:19.212319Z,pricing,INFO,slow query sampled: 212ms
+2026-11-17T01:56:58.284423Z,pricing,INFO,GET /health 200
+2026-11-17T01:57:08.770895Z,www,INFO,GET /health 200
+2026-11-17T01:58:39.091456Z,basket,INFO,GET /health 200
+2026-11-17T01:58:48.969416Z,warehouse,INFO,token refreshed
+2026-11-17T01:58:51.283557Z,basket,INFO,cache refreshed

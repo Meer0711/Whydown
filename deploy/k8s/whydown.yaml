@@ -1,0 +1,68 @@
+# Runs many copies and adds more when they get busy. Expects a secret named `whydown` holding
+# WHYDOWN_DATABASE_URL, WHYDOWN_REDIS_URL and, if used, WHYDOWN_AI_API_KEY.
+# Written but not yet run on a real cluster. Replace the image name first.
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: whydown-api }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: whydown-api } }
+  template:
+    metadata: { labels: { app: whydown-api } }
+    spec:
+      containers:
+        - name: api
+          image: ghcr.io/YOUR-NAME/whydown:latest
+          ports: [{ containerPort: 8000 }]
+          envFrom: [{ secretRef: { name: whydown } }]
+          env:
+            - { name: WHYDOWN_RUN_WORKER, value: "false" }
+            # Reads the real visitor address from your ingress, so limits apply per person.
+            # Safe only while nothing but the ingress can reach these pods.
+            - { name: FORWARDED_ALLOW_IPS, value: "*" }
+          readinessProbe: { httpGet: { path: /readyz, port: 8000 } }
+          livenessProbe: { httpGet: { path: /healthz, port: 8000 } }
+          resources: { requests: { cpu: 250m, memory: 256Mi }, limits: { memory: 512Mi } }
+          securityContext: { runAsNonRoot: true, allowPrivilegeEscalation: false }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: whydown-worker }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: whydown-worker } }
+  template:
+    metadata: { labels: { app: whydown-worker } }
+    spec:
+      containers:
+        - name: worker
+          image: ghcr.io/YOUR-NAME/whydown:latest
+          command: ["python", "-m", "whydown.worker"]
+          envFrom: [{ secretRef: { name: whydown } }]
+          resources: { requests: { cpu: 250m, memory: 256Mi }, limits: { memory: 512Mi } }
+          securityContext: { runAsNonRoot: true, allowPrivilegeEscalation: false }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: whydown }
+spec:
+  selector: { app: whydown-api }
+  ports: [{ port: 80, targetPort: 8000 }]
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: { name: whydown-api }
+spec:
+  scaleTargetRef: { apiVersion: apps/v1, kind: Deployment, name: whydown-api }
+  minReplicas: 2
+  maxReplicas: 20
+  metrics: [{ type: Resource, resource: { name: cpu, target: { type: Utilization, averageUtilization: 65 } } }]
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: { name: whydown-worker }
+spec:
+  scaleTargetRef: { apiVersion: apps/v1, kind: Deployment, name: whydown-worker }
+  minReplicas: 2
+  maxReplicas: 40
+  metrics: [{ type: Resource, resource: { name: cpu, target: { type: Utilization, averageUtilization: 65 } } }]

@@ -1,0 +1,14 @@
+caller,callee,background
+patient-portal,front-proxy,False
+reception-desk,front-proxy,False
+front-proxy,sign-in,False
+front-proxy,appointments,False
+front-proxy,video-visits,False
+front-proxy,test-results,False
+appointments,doctor-rosters,False
+appointments,health-fund,False
+appointments,reminder-queue,True
+reminder-queue,reminders,True
+doctor-rosters,records-db,False
+test-results,records-db,False
+sign-in,records-db,False

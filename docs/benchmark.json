@@ -1,0 +1,106 @@
+{
+  "normal": {
+    "baseline": {
+      "faults": 2400,
+      "right_service": 0.8196,
+      "right_service_and_cause": 0.2492,
+      "right_in_top_three": 0.2492,
+      "claimed_a_second_cause_that_was_not_there": 0.0,
+      "said_not_sure": 0.0,
+      "healthy_runs": 200,
+      "false_alarms": 0.0,
+      "ms_per_run": 3.28,
+      "per_fault": {
+        "bank-down": 0.0,
+        "cart-memory-full": 0.0,
+        "delivery-certificate": 0.0,
+        "delivery-overload": 1.0,
+        "emails-stuck": 0.0,
+        "flash-sale": 0.0,
+        "order-disk-full": 0.0,
+        "payment-release": 0.99,
+        "product-records-busy": 0.0,
+        "stock-leak": 0.0,
+        "stock-network": 0.0,
+        "suggestions-config": 1.0
+      }
+    },
+    "whydown": {
+      "faults": 2400,
+      "right_service": 1.0,
+      "right_service_and_cause": 1.0,
+      "right_in_top_three": 1.0,
+      "claimed_a_second_cause_that_was_not_there": 0.0,
+      "said_not_sure": 0.0,
+      "healthy_runs": 200,
+      "false_alarms": 0.0,
+      "ms_per_run": 12.97,
+      "per_fault": {
+        "bank-down": 1.0,
+        "cart-memory-full": 1.0,
+        "delivery-certificate": 1.0,
+        "delivery-overload": 1.0,
+        "emails-stuck": 1.0,
+        "flash-sale": 1.0,
+        "order-disk-full": 1.0,
+        "payment-release": 1.0,
+        "product-records-busy": 1.0,
+        "stock-leak": 1.0,
+        "stock-network": 1.0,
+        "suggestions-config": 1.0
+      }
+    }
+  },
+  "hard": {
+    "baseline": {
+      "faults": 2400,
+      "right_service": 0.7779,
+      "right_service_and_cause": 0.2387,
+      "right_in_top_three": 0.2387,
+      "claimed_a_second_cause_that_was_not_there": 0.0,
+      "said_not_sure": 0.0,
+      "healthy_runs": 200,
+      "false_alarms": 0.0,
+      "ms_per_run": 3.79,
+      "per_fault": {
+        "bank-down": 0.0,
+        "cart-memory-full": 0.0,
+        "delivery-certificate": 0.0,
+        "delivery-overload": 0.985,
+        "emails-stuck": 0.0,
+        "flash-sale": 0.0,
+        "order-disk-full": 0.0,
+        "payment-release": 0.89,
+        "product-records-busy": 0.0,
+        "stock-leak": 0.0,
+        "stock-network": 0.0,
+        "suggestions-config": 0.99
+      }
+    },
+    "whydown": {
+      "faults": 2400,
+      "right_service": 0.9929,
+      "right_service_and_cause": 0.97,
+      "right_in_top_three": 0.97,
+      "claimed_a_second_cause_that_was_not_there": 0.0,
+      "said_not_sure": 0.025,
+      "healthy_runs": 200,
+      "false_alarms": 0.0,
+      "ms_per_run": 13.86,
+      "per_fault": {
+        "bank-down": 1.0,
+        "cart-memory-full": 0.995,
+        "delivery-certificate": 0.695,
+        "delivery-overload": 0.99,
+        "emails-stuck": 1.0,
+        "flash-sale": 0.985,
+        "order-disk-full": 1.0,
+        "payment-release": 1.0,
+        "product-records-busy": 0.995,
+        "stock-leak": 0.995,
+        "stock-network": 0.99,
+        "suggestions-config": 0.995
+      }
+    }
+  }
+}

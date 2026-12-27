@@ -1,0 +1,121 @@
+time,service,level,message
+2026-12-27T08:06:01.167Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:01.167Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T08:06:06.316Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:06.317Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T08:06:12.175Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:12.176Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:06:17.948Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:17.949Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:06:23.024Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:23.024Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:06:26.045Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:26.046Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:06:31.995Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:31.995Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:06:37.709Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:37.710Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:06:42.173Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:42.173Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:06:46.363Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:46.364Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T08:06:52.591Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:52.592Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T08:06:57.323Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:06:57.323Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:07:03.601Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:03.602Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:07:08.802Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:08.803Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:07:13.201Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:13.201Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:07:19.804Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:19.804Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T08:07:25.774Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:25.775Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:07:32.031Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:32.032Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:07:39.846Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:39.847Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:07:44.170Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:44.171Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:07:48.558Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:48.558Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:07:53.475Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:53.476Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:07:59.219Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:07:59.220Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:08:04.108Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:04.109Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:08:09.010Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:09.011Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:08:14.813Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:14.813Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:08:19.598Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:19.599Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T08:08:23.811Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:23.813Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:08:28.797Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:28.797Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:08:34.955Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:34.956Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:08:40.157Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:40.158Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:08:43.628Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:43.630Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:08:46.855Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:46.858Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:08:51.782Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:51.782Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:08:56.722Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:08:56.722Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T08:09:01.409Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:01.409Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:09:06.846Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:06.846Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:09:11.336Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:11.337Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:09:16.309Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:16.312Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:09:22.260Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:22.263Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T08:09:27.204Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:27.205Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:09:31.722Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:31.723Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:09:36.389Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:36.390Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:09:42.086Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:42.086Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:09:46.334Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:46.335Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:09:50.007Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:50.008Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:09:55.808Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:09:55.808Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:10:01.770Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:01.771Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:10:07.208Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:07.209Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:10:11.539Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:11.539Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:10:14.717Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:14.718Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:10:19.669Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:19.669Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T08:10:24.370Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:24.371Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T08:10:28.910Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:28.911Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:10:33.766Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:33.766Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T08:10:37.692Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:37.693Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:10:43.403Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:43.403Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:10:48.270Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:48.270Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:10:53.065Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:53.066Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:10:58.809Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:10:58.810Z,website,WARN,GET http://gateway/order returned 502

@@ -1,0 +1,114 @@
+time,service,level,message
+2026-12-27T07:46:42.133Z,gateway,ERROR,GET http://basket/add failed: RemoteProtocolError: connection refused
+2026-12-27T07:46:42.134Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:46:42.718Z,basket,ERROR,"process ended unexpectedly, exit code 2"
+2026-12-27T07:46:46.120Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:46:46.121Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:46:51.588Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:46:51.589Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:46:56.313Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:46:56.314Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:46:59.824Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:46:59.825Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:04.394Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:04.394Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:07.059Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:07.060Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:09.381Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:09.382Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:12.515Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:12.516Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:14.854Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:14.855Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:18.339Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:18.340Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:22.290Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:22.291Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:25.966Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:25.966Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:30.617Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:30.618Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:34.299Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:34.300Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:38.551Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:38.551Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:42.453Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:42.454Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:45.730Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:45.731Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:47.660Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:47.660Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:50.455Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:50.456Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:53.445Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:53.445Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:55.675Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:55.675Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:57.896Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:47:57.897Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:00.549Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:00.550Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:05.903Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:05.904Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:08.136Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:08.136Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:10.566Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:10.566Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:12.901Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:12.902Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:18.014Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:18.015Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:21.064Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:21.064Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:25.185Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:25.185Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:29.788Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:29.789Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:32.735Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:32.736Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:36.829Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:36.830Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:40.362Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:40.363Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:43.448Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:43.449Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:45.348Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:45.349Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:47.117Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:47.118Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:50.734Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:50.734Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:51.948Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:51.950Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:55.482Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:48:55.482Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:00.736Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:00.737Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:03.059Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:03.060Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:06.701Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:06.702Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:10.372Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:10.373Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:12.564Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:12.565Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:16.563Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:16.564Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:20.252Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:20.253Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:24.762Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:24.762Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:27.037Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:27.038Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:29.749Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:29.750Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:31.250Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:31.251Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:33.951Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:33.952Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:41.784Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:41.784Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:43.278Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:43.279Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:47.285Z,gateway,ERROR,GET http://basket/add failed: ConnectError: connection refused
+2026-12-27T07:49:47.286Z,website,WARN,GET http://gateway/basket returned 502

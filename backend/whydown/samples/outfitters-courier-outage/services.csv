@@ -1,0 +1,20 @@
+id,name,kind,role
+www,Website,website,Where customers browse outdoor gear.
+mobile-api,Phone app,website,Serves the iPhone and Android apps.
+edge-gateway,Entrance,gateway,Checks every request and sends it on.
+identity,Sign-in,login,Knows who each customer is.
+range-finder,Gear finder,search,Helps people find the right tent or boot.
+pricing,Pricing,service,"Works out prices, sales and member discounts."
+basket,Basket,cart,Holds what people plan to buy.
+orders,Orders,checkout,Creates and tracks each order.
+payments-adapter,Card payments,payment,Talks to the card company.
+fraud-check,Fraud check,service,Spots suspicious orders.
+warehouse,Warehouse,stock,Knows what is on the shelves in Botany.
+shipping-quotes,Shipping,delivery,Finds the cheapest delivery.
+events-stream,Event line,queue,Passes news between the parts.
+notifier,Messages,message,Sends emails and texts.
+orders-postgres,Order database,database,Keeps every order safe.
+gear-elastic,Gear index,database,A fast index of all gear.
+session-redis,Quick memory,memory,Remembers visitors for a short time.
+card-network,Card company,partner,Another company that approves cards.
+courier-api,Courier,partner,Another company that delivers parcels.

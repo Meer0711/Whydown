@@ -1,0 +1,159 @@
+[
+  {
+    "id": "fernhollow-leaky-release",
+    "company": "Fernhollow Market",
+    "title": "Orders fail and the shelf is empty",
+    "over": false,
+    "show": true,
+    "causes": [
+      {
+        "service": "stock",
+        "cause": "bad_release"
+      }
+    ],
+    "next": "fernhollow-after-the-fix"
+  },
+  {
+    "id": "fernhollow-just-recovered",
+    "company": "Fernhollow Market",
+    "title": "Trouble that ended before anyone looked",
+    "over": true,
+    "show": true,
+    "causes": [
+      {
+        "service": "stock",
+        "cause": "bad_release"
+      }
+    ],
+    "next": null
+  },
+  {
+    "id": "fernhollow-after-the-fix",
+    "company": "Fernhollow Market",
+    "title": "After the fix",
+    "over": false,
+    "show": false,
+    "causes": [],
+    "next": null
+  },
+  {
+    "id": "fernhollow-bad-release",
+    "company": "Fernhollow Market",
+    "title": "Half of the shelf pages break",
+    "over": false,
+    "show": false,
+    "causes": [
+      {
+        "service": "catalog",
+        "cause": "bad_release"
+      }
+    ],
+    "next": "fernhollow-healthy"
+  },
+  {
+    "id": "fernhollow-memory-leak",
+    "company": "Fernhollow Market",
+    "title": "The basket stops working",
+    "over": false,
+    "show": true,
+    "causes": [
+      {
+        "service": "basket",
+        "cause": "memory_full"
+      }
+    ],
+    "next": "fernhollow-healthy"
+  },
+  {
+    "id": "fernhollow-slow-courier",
+    "company": "Fernhollow Market",
+    "title": "Checkout is slow and then fails",
+    "over": false,
+    "show": false,
+    "causes": [
+      {
+        "service": "parcel-courier",
+        "cause": "partner_outage"
+      }
+    ],
+    "next": "fernhollow-healthy"
+  },
+  {
+    "id": "fernhollow-crash",
+    "company": "Fernhollow Market",
+    "title": "Nobody can pay",
+    "over": false,
+    "show": true,
+    "causes": [
+      {
+        "service": "payments",
+        "cause": "went_silent"
+      }
+    ],
+    "next": "fernhollow-healthy"
+  },
+  {
+    "id": "fernhollow-stuck-emails",
+    "company": "Fernhollow Market",
+    "title": "No order emails arrive",
+    "over": false,
+    "show": false,
+    "causes": [
+      {
+        "service": "email-queue",
+        "cause": "queue_stuck"
+      }
+    ],
+    "next": "fernhollow-healthy"
+  },
+  {
+    "id": "fernhollow-two-problems",
+    "company": "Fernhollow Market",
+    "title": "Search and checkout break together",
+    "over": false,
+    "show": true,
+    "causes": [
+      {
+        "service": "search",
+        "cause": "bad_config"
+      },
+      {
+        "service": "parcel-courier",
+        "cause": "partner_outage"
+      }
+    ],
+    "next": "fernhollow-healthy"
+  },
+  {
+    "id": "fernhollow-rush",
+    "company": "Fernhollow Market",
+    "title": "Far too many visitors",
+    "over": false,
+    "show": false,
+    "causes": [
+      {
+        "service": "gateway",
+        "cause": "traffic_surge"
+      }
+    ],
+    "next": "fernhollow-healthy"
+  },
+  {
+    "id": "fernhollow-busy-day",
+    "company": "Fernhollow Market",
+    "title": "A busy sale day, but nothing is wrong",
+    "over": false,
+    "show": true,
+    "causes": [],
+    "next": null
+  },
+  {
+    "id": "fernhollow-healthy",
+    "company": "Fernhollow Market",
+    "title": "A normal day",
+    "over": false,
+    "show": false,
+    "causes": [],
+    "next": null
+  }
+]

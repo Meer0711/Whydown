@@ -1,0 +1,350 @@
+time,service,level,message
+2026-12-27T07:24:43.420000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:43.422Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:24:43.422Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:43.423Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:24:43.424Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:24:45.278000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:45.346Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:45.803000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:46.206000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:46.690000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:46.884Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:24:46.884Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:46.932000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:47.345000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:47.821000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:48.088000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:48.089Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:24:48.090Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:24:49.071Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:49.165000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:50.008000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:50.315000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:51.408000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:51.867000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:52.212Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:24:52.212Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:52.293000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:52.778000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:52.982000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:52.984Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:24:52.986Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:24:53.491000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:53.949000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:53.984Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:54.756000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:55.630000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:56.115000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:57.216000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:57.373Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:57.374Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:24:58.088000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:58.532000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:58.538Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:24:58.538Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:24:58.929000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:24:58.930Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:24:59.765000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:00.499000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:01.132000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:01.552000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:02.046000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:02.597000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:02.934000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:02.934Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:02.935Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:02.935Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:25:02.936Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:25:03.458000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:03.604Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:04.254000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:04.590000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:05.077000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:05.619000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:06.558000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:06.821000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:07.248000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:07.249Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:07.250Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:07.491Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:07.586000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:07.851000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:08.011Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:08.011Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:08.163000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:08.634000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:09.284000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:09.700000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:10.033000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:10.720000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:10.722Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:10.722Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:10.986Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:11.194000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:11.454000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:11.607Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:11.608Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:11.729000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:12.810000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:13.275000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:13.792000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:14.182000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:14.322000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:14.323Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:14.324Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:14.588Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:14.855000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:15.327000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:16.276000Z,orders-db,ERROR,"FATAL:  sorry, too many clients already"
+2026-12-27T07:25:17.250Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:17.251Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:18.756Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:18.757Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:19.216Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:21.705Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:21.707Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:23.901Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:23.902Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:24.589Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:25.569Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:25.570Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:27.574Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:27.574Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:28.292Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:29.400Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:29.402Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:31.559Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:25:31.560Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:25:32.625Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:35.432Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:35.433Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:36.280Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:36.280Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:36.680Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:38.901Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:38.903Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:40.622Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:40.623Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:41.916Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:42.125Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:42.125Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:45.307Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:45.308Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:46.195Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:49.068Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:49.069Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:49.693Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:25:49.694Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:25:51.383Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:52.604Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:52.605Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:54.123Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:25:54.124Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:25:55.639Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:57.440Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:25:57.442Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:25:58.251Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:25:58.252Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:25:59.756Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:00.651Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:00.652Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:02.201Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:02.202Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:04.053Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:05.603Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:05.610Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:06.711Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:06.714Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:07.719Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:10.643Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:10.644Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:11.507Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:11.507Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:13.971Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:15.564Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:15.565Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:16.954Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:16.955Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:18.658Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:21.673Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:21.674Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:22.295Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:22.296Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:23.133Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:26.022Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:26.023Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:26.284Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:26.286Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:27.528Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:29.965Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:26:29.966Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:26:31.333Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:33.488Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:33.489Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:34.015Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:34.016Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:35.199Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:36.511Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:36.513Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:39.679Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:39.680Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:41.216Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:43.393Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:43.394Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:44.257Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:44.258Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:45.104Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:47.442Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:47.443Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:48.687Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:48.688Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:49.479Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:53.626Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:53.627Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:26:54.238Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:55.244Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:26:55.245Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:26:58.732Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:26:58.733Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:00.316Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:01.390Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:01.391Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:05.371Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:05.373Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:06.641Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:06.642Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:06.758Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:09.746Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:09.747Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:11.045Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:11.282Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:11.283Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:14.332Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:27:14.333Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:27:15.322Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:16.940Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:16.941Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:18.182Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:18.183Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:19.297Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:20.463Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:20.464Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:22.337Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:27:22.338Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:27:23.836Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:26.082Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:26.083Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:27.429Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:27.430Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:29.073Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:31.287Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:31.287Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:31.870Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:31.871Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:33.485Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:36.939Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:36.940Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:37.125Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:37.126Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:38.861Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:40.809Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:40.810Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:41.601Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:41.601Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:43.131Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:44.828Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:44.829Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:45.086Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:45.086Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:47.112Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:49.694Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:27:49.696Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:27:50.081Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:50.086Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:51.149Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:55.275Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:27:55.275Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:27:55.747Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:58.245Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:27:58.247Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:27:59.731Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:27:59.732Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:28:01.053Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:02.561Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:02.566Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:04.033Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:28:04.034Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:28:05.838Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:05.840Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:05.861Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:08.593Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:08.594Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:09.583Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:09.584Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:10.184Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:12.358Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:12.359Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:12.472Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:12.473Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:13.596Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:16.507Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:28:16.508Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:28:17.868Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:17.869Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:19.902Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:21.598Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:21.599Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:24.158Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:24.322Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:24.323Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:26.159Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:26.162Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:28.456Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:31.834Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:31.835Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:31.942Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:31.944Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:33.365Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:35.319Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:35.325Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:35.577Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:35.579Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:36.634Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:39.693Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:39.693Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:40.898Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:41.919Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:41.920Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:43.489Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:43.489Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:44.327Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:47.162Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:47.163Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:48.628Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:48.630Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:50.103Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:52.293Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:52.294Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:53.988Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:53.989Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:28:55.451Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:57.082Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:28:57.083Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:28:59.257Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:28:59.258Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:29:00.281Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:29:03.377Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:29:03.378Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:29:04.063Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:29:04.583Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:29:04.584Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:29:07.482Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:29:07.482Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:29:08.127Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:29:08.128Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:29:08.134Z,catalog,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:29:12.808Z,checkout,WARN,GET http://stock/reserve returned 500
+2026-12-27T07:29:12.808Z,stock,ERROR,"Unhandled exception in __connect_addr (line 1173): TooManyConnectionsError: sorry, too many clients already"
+2026-12-27T07:29:13.667Z,gateway,WARN,GET http://catalog/list returned 500
+2026-12-27T07:29:13.668Z,website,WARN,GET http://gateway/browse returned 502

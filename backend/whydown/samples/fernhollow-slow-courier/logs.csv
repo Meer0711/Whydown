@@ -1,0 +1,239 @@
+time,service,level,message
+2026-12-27T07:44:51.512Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:44:51.513Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:44:53.486Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:44:53.486Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:44:53.830Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:44:53.831Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:44:57.249Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:44:57.249Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:44:57.670Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:44:57.671Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:02.424Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:02.425Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:04.500Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:45:04.501Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:45:06.737Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:06.739Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:12.377Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:45:12.378Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:45:14.330Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:14.331Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:18.578Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:18.579Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:22.986Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:45:22.987Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:45:26.748Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:26.749Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:33.266Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:45:33.267Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:45:33.403Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:33.404Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:38.124Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:38.125Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:40.107Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:45:40.108Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:45:43.326Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:43.327Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:46.426Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:45:46.427Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:45:48.310Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:48.312Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:48.537Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:45:48.538Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:45:52.313Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:52.314Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:53.154Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:45:53.155Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:45:56.503Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:45:56.504Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:45:56.814Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:45:56.814Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:46:00.917Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:00.918Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:01.973Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:46:01.974Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:46:04.842Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:04.843Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:05.872Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:05.873Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:46:07.736Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:07.737Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:46:08.757Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:08.760Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:10.969Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:10.969Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:46:12.929Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:12.930Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:20.225Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:20.226Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:22.954Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:22.955Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:46:24.730Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:24.731Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:46:25.084Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:25.085Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:29.540Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:29.543Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:46:29.628Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:29.629Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:34.018Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:34.019Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:46:34.554Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:34.555Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:38.791Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:38.792Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:41.969Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:41.970Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:46:43.733Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:43.734Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:47.243Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:46:47.244Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:46:51.141Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:51.143Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:52.443Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:52.444Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:46:54.274Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:54.275Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:46:56.511Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:56.512Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:46:58.618Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:46:58.619Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:46:59.049Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:46:59.050Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:03.068Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:03.069Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:47:03.863Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:03.864Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:06.031Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:47:06.032Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:47:07.142Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:07.143Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:11.141Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:11.142Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:47:13.939Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:13.940Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:17.803Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:17.803Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:19.194Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:19.195Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:21.172Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:21.173Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:47:22.387Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:22.389Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:28.355Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:28.356Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:29.709Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:47:29.710Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:47:33.457Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:33.458Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:47:33.949Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:33.950Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:37.333Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:37.334Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:47:37.539Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:37.540Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:44.118Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:44.118Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:47:44.336Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:44.336Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:47.598Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:47.599Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:47:48.768Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:48.769Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:52.365Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:52.366Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:47:53.557Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:47:53.558Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:55.354Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:47:55.354Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:47:57.964Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:47:57.964Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:02.668Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:02.669Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:02.669Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:48:02.670Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:48:08.587Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:08.588Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:09.739Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:48:09.740Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:48:14.460Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:14.461Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:15.512Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:48:15.513Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:48:17.674Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:17.676Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:19.721Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:48:19.722Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:48:24.550Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:24.551Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:24.886Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:48:24.887Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:48:27.460Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:48:27.460Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:28.691Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:28.692Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:34.399Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:34.400Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:36.402Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:48:36.403Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:48:39.150Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:39.151Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:41.144Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:48:41.145Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:48:43.919Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:43.920Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:45.797Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:48:45.797Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:48:48.424Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:48.425Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:53.707Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:48:53.707Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:48:55.137Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:55.138Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:48:56.751Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:48:56.752Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:48:58.419Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:48:58.420Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:02.591Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:49:02.592Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:49:04.093Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:04.094Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:07.670Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:07.670Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:08.169Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:08.170Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:14.050Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:14.051Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:16.533Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:49:16.534Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:49:20.462Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:20.463Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:22.453Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:22.454Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:49:24.898Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:24.899Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:49:25.199Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:25.199Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:29.799Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:29.800Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:49:30.038Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:30.039Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:33.250Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:33.251Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:49:33.715Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:33.716Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:37.971Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:37.972Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:49:38.875Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:38.876Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:41.718Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:41.718Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:49:43.014Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:43.015Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:46.873Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:46.874Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:49:48.229Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:49:48.231Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:49:49.196Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:49:49.196Z,website,WARN,GET http://gateway/search returned 502

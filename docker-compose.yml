@@ -1,0 +1,52 @@
+# The full setup: website and API, two workers, PostgreSQL and Redis.
+# Start:  docker compose up --build      Then open http://localhost:8000
+# These passwords are for your own computer only. Never use them on a public server.
+x-app: &app
+  build: .
+  environment: &env
+    WHYDOWN_DATABASE_URL: postgresql+asyncpg://whydown:local-only@postgres/whydown
+    WHYDOWN_REDIS_URL: redis://:local-only@redis:6379/0
+    WHYDOWN_RUN_WORKER: "false"
+    WHYDOWN_LIVE_CONFIG: ${WHYDOWN_LIVE_CONFIG:-}
+    WHYDOWN_PUSH_TOKEN: ${WHYDOWN_PUSH_TOKEN:-}
+    WHYDOWN_PUBLIC_URL: ${WHYDOWN_PUBLIC_URL:-http://localhost:8000}
+    WHYDOWN_ACCOUNTS: ${WHYDOWN_ACCOUNTS:-false}
+    WHYDOWN_SETUP_CODE: ${WHYDOWN_SETUP_CODE:-}
+    WHYDOWN_SIGNUP: ${WHYDOWN_SIGNUP:-invited}
+    WHYDOWN_SECRET_KEY: ${WHYDOWN_SECRET_KEY:-}
+    WHYDOWN_SMTP_HOST: ${WHYDOWN_SMTP_HOST:-}
+    WHYDOWN_SMTP_PORT: ${WHYDOWN_SMTP_PORT:-587}
+    WHYDOWN_SMTP_USER: ${WHYDOWN_SMTP_USER:-}
+    WHYDOWN_SMTP_PASSWORD: ${WHYDOWN_SMTP_PASSWORD:-}
+    WHYDOWN_MAIL_FROM: ${WHYDOWN_MAIL_FROM:-}
+    WHYDOWN_NOTIFY_URL: ${WHYDOWN_NOTIFY_URL:-}
+    WHYDOWN_AI_MODEL: ${WHYDOWN_AI_MODEL:-}
+    WHYDOWN_AI_BASE_URL: ${WHYDOWN_AI_BASE_URL:-http://host.docker.internal:11434/v1}
+    WHYDOWN_AI_API_KEY: ${WHYDOWN_AI_API_KEY:-not-needed}
+  volumes: ["./config:/config:ro"]
+  extra_hosts: ["host.docker.internal:host-gateway"]
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis: { condition: service_healthy }
+
+services:
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8000:8000"]
+  worker:
+    <<: *app
+    command: python -m whydown.worker
+    healthcheck: { disable: true }
+    deploy: { replicas: 2 }
+  postgres:
+    image: postgres:17-alpine
+    environment: { POSTGRES_USER: whydown, POSTGRES_PASSWORD: local-only, POSTGRES_DB: whydown }
+    volumes: ["postgres:/var/lib/postgresql/data"]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U whydown"], interval: 3s, retries: 20 }
+  redis:
+    image: redis:8-alpine
+    command: redis-server --appendonly yes --requirepass local-only
+    volumes: ["redis:/data"]
+    healthcheck: { test: ["CMD", "redis-cli", "-a", "local-only", "--no-auth-warning", "ping"], interval: 3s, retries: 20 }
+
+volumes: { postgres: {}, redis: {} }

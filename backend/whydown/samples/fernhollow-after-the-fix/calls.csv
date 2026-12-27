@@ -1,0 +1,17 @@
+caller,callee,background
+website,gateway,false
+gateway,catalog,false
+gateway,search,false
+gateway,basket,false
+gateway,checkout,false
+catalog,cache,false
+catalog,orders-db,false
+basket,cache,false
+checkout,stock,false
+checkout,payments,false
+checkout,delivery,false
+stock,orders-db,false
+payments,card-company,false
+delivery,parcel-courier,false
+checkout,email-queue,true
+emails,email-queue,true

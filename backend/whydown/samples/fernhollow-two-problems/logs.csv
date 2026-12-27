@@ -1,0 +1,294 @@
+time,service,level,message
+2026-12-27T07:55:26.100Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:55:26.101Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:55:26.102Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:55:29.155Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:55:29.156Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:55:30.956Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:55:30.956Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:55:32.736Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:55:32.736Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:55:37.136Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:55:39.106Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:55:39.107Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:55:39.752Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:55:39.753Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:55:40.245Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:55:44.740Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:55:44.741Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:55:45.986Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:55:45.987Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:55:46.091Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:55:49.195Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:55:49.196Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:55:49.479Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:55:49.480Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:55:54.093Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:55:54.094Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:55:54.198Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:55:54.199Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:55:55.218Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:55:57.790Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:55:57.791Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:55:58.017Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:55:58.018Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:55:59.735Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:04.085Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:56:04.086Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:56:04.725Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:04.726Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:05.346Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:07.916Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:56:07.916Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:56:09.486Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:09.649Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:09.650Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:12.042Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:56:12.043Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:56:14.210Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:14.210Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:14.812Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:56:14.813Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:56:15.697Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:19.757Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:19.758Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:20.529Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:21.437Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:56:21.437Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:56:24.505Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:24.505Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:26.128Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:56:26.129Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:56:26.440Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:29.928Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:29.929Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:31.177Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:56:31.178Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:56:32.226Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:33.765Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:56:33.765Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:56:33.778Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:33.778Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:38.698Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:40.086Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:40.086Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:40.728Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:56:40.728Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:56:42.260Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:44.226Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:44.227Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:45.749Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:56:45.749Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:56:48.264Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:48.264Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:48.457Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:48.868Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:56:48.869Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:56:54.502Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:56:54.503Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:56:55.403Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:56:55.404Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:56:55.405Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:57:00.393Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:57:00.394Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:57:00.779Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:00.779Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:02.053Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:03.599Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:57:03.599Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:57:04.236Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:04.237Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:08.645Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:57:08.646Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:57:10.121Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:10.122Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:11.640Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:13.354Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:57:13.354Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:57:14.125Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:14.126Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:14.880Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:16.891Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:18.152Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:57:18.153Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:57:20.038Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:21.847Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:21.849Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:24.180Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:57:24.181Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:57:25.349Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:27.450Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:27.450Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:31.464Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:32.001Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:32.002Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:33.341Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:57:33.342Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:57:37.184Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:37.185Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:37.438Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:40.582Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:57:40.583Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:57:43.684Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:43.685Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:44.969Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:46.106Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:57:46.106Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:57:48.474Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:48.475Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:50.049Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:53.349Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:57:53.349Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:57:54.938Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:54.939Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:55.239Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:57:59.359Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:57:59.360Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:57:59.361Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:57:59.361Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:58:01.817Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:03.637Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:03.637Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:04.007Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:58:04.008Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:58:07.512Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:08.747Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:08.748Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:08.884Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:58:08.885Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:58:11.356Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:12.221Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:58:12.222Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:58:13.145Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:13.146Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:14.145Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:16.501Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:19.082Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:58:19.082Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:58:20.388Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:20.389Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:21.165Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:25.047Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:25.048Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:25.176Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:58:25.177Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:58:27.523Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:28.163Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:58:28.164Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:58:29.529Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:29.530Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:31.595Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:58:31.595Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:58:33.822Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:33.823Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:34.070Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:35.976Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:58:35.976Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:58:38.193Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:38.193Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:39.708Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:58:39.709Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:58:39.934Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:43.096Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:43.097Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:44.256Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:44.257Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:58:44.258Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:58:48.310Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:48.311Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:49.268Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:58:49.684Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:58:49.685Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:58:52.466Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:52.467Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:52.775Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:58:52.775Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:58:56.547Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:58:56.548Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:58:57.015Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:58:57.015Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:58:57.534Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:00.693Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:00.695Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:02.203Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:59:02.203Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:59:02.873Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:04.695Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:04.696Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:09.352Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:59:09.352Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:59:10.850Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:10.850Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:12.028Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:12.839Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T07:59:12.839Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:59:15.634Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:15.635Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:15.766Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:59:15.767Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:59:17.508Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:20.638Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:20.639Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:22.137Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:59:22.138Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:59:22.415Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:24.294Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:24.295Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:26.532Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:29.718Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:59:29.718Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:59:31.493Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:32.248Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:32.249Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:34.755Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:59:34.755Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:59:36.160Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:36.651Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:36.652Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:38.825Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T07:59:38.826Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T07:59:40.880Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:40.881Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:42.581Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:46.828Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:47.200Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:59:47.201Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:59:47.534Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:47.535Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:51.320Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:51.321Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:51.682Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:59:51.682Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T07:59:52.137Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:54.647Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:59:54.648Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T07:59:55.883Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:55.884Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T07:59:57.672Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T07:59:57.673Z,website,WARN,GET http://gateway/basket returned 502
+2026-12-27T07:59:58.822Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T07:59:59.424Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T07:59:59.425Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T08:00:02.205Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T08:00:04.978Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:00:04.979Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:00:05.870Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T08:00:05.871Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T08:00:08.313Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:00:08.313Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:00:11.148Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T08:00:11.149Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T08:00:12.001Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T08:00:13.589Z,gateway,WARN,GET http://checkout/order returned 502
+2026-12-27T08:00:13.590Z,website,WARN,GET http://gateway/order returned 502
+2026-12-27T08:00:15.583Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T08:00:16.895Z,gateway,ERROR,"shedding load: connect queue overflow, 6 requests already in progress"
+2026-12-27T08:00:16.895Z,website,WARN,GET http://gateway/browse returned 502
+2026-12-27T08:00:16.996Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T08:00:16.997Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T08:00:19.907Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"
+2026-12-27T08:00:20.626Z,delivery,ERROR,GET http://parcel-courier/quotes timed out after 3000ms
+2026-12-27T08:00:20.627Z,checkout,WARN,GET http://delivery/quote returned 502
+2026-12-27T08:00:22.470Z,gateway,WARN,GET http://search/search returned 502
+2026-12-27T08:00:22.471Z,website,WARN,GET http://gateway/search returned 502
+2026-12-27T08:00:22.596Z,search,ERROR,"invalid config: unknown setting search.index 'products-v3', index not found"

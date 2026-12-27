@@ -1,0 +1,42 @@
+[
+  {
+    "id": "outfitters-order-database-jam",
+    "company": "Bluegum Outfitters",
+    "title": "Orders are failing"
+  },
+  {
+    "id": "outfitters-bad-price-update",
+    "company": "Bluegum Outfitters",
+    "title": "Prices will not load"
+  },
+  {
+    "id": "outfitters-courier-outage",
+    "company": "Bluegum Outfitters",
+    "title": "Checkout is stuck on delivery"
+  },
+  {
+    "id": "outfitters-two-problems",
+    "company": "Bluegum Outfitters",
+    "title": "Two things broke at once"
+  },
+  {
+    "id": "outfitters-quiet-day",
+    "company": "Bluegum Outfitters",
+    "title": "Everything looks normal"
+  },
+  {
+    "id": "clinics-roster-memory",
+    "company": "Harbour Clinics",
+    "title": "Patients cannot book"
+  },
+  {
+    "id": "clinics-filling-up",
+    "company": "Harbour Clinics",
+    "title": "All fine now, but filling up"
+  },
+  {
+    "id": "clinics-reminders-blocked",
+    "company": "Harbour Clinics",
+    "title": "Patients get no reminders"
+  }
+]

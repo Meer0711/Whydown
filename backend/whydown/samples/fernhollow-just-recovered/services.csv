@@ -1,0 +1,16 @@
+id,name,kind,role,partner,customers
+website,Website,website,Where customers browse and buy.,,true
+gateway,Front door,gateway,Sends every request to the right place.,,
+catalog,Product shelf,shelf,Shows products and prices.,,
+search,Search,search,Finds products by name.,,
+basket,Basket,cart,Remembers what people want to buy.,,
+checkout,Checkout,checkout,Turns a basket into an order.,,
+payments,Payments,payment,Takes the money.,,
+stock,Stock room,stock,Reserves the items of an order.,,
+delivery,Delivery,delivery,Works out delivery dates and prices.,,
+emails,Order emails,message,Sends a confirmation after each order.,,
+email-queue,Email queue,queue,Holds emails until they are sent.,,
+orders-db,Order database,database,Keeps every order and the stock count.,,
+cache,Quick memory,memory,Keeps often-used answers close by.,,
+card-company,Card company,partner,An outside company that charges cards.,true,
+parcel-courier,Parcel courier,partner,An outside company that delivers.,true,

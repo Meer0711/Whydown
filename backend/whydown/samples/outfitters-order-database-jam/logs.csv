@@ -1,0 +1,137 @@
+time,service,level,message
+2026-11-17T01:01:09.717534Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:01:10.604359Z,shipping-quotes,INFO,GET /health 200
+2026-11-17T01:02:38.447108Z,notifier,INFO,cache refreshed
+2026-11-17T01:02:40.112776Z,events-stream,INFO,token refreshed
+2026-11-17T01:02:56.700202Z,basket,INFO,scheduled cleanup finished
+2026-11-17T01:03:33.588065Z,orders-postgres,INFO,slow query sampled: 212ms
+2026-11-17T01:04:35.453008Z,events-stream,INFO,cache refreshed
+2026-11-17T01:05:12.229800Z,fraud-check,INFO,scheduled cleanup finished
+2026-11-17T01:05:32.312703Z,range-finder,INFO,cache refreshed
+2026-11-17T01:05:52.805444Z,notifier,INFO,slow query sampled: 212ms
+2026-11-17T01:06:16.444013Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:06:22.662142Z,basket,INFO,GET /health 200
+2026-11-17T01:06:31.102926Z,edge-gateway,INFO,cache refreshed
+2026-11-17T01:07:24.693924Z,identity,INFO,scheduled cleanup finished
+2026-11-17T01:08:56.081817Z,orders,INFO,GET /health 200
+2026-11-17T01:09:04.071622Z,mobile-api,INFO,cache refreshed
+2026-11-17T01:09:22.311138Z,orders-postgres,INFO,scheduled cleanup finished
+2026-11-17T01:10:41.073397Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:10:52.517639Z,orders-postgres,INFO,GET /health 200
+2026-11-17T01:11:25.562017Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:12:21.519969Z,events-stream,INFO,token refreshed
+2026-11-17T01:13:49.072459Z,www,INFO,scheduled cleanup finished
+2026-11-17T01:13:49.211743Z,gear-elastic,INFO,slow query sampled: 212ms
+2026-11-17T01:14:51.013972Z,orders-postgres,INFO,slow query sampled: 212ms
+2026-11-17T01:15:13.128794Z,orders,INFO,token refreshed
+2026-11-17T01:16:00.850504Z,gear-elastic,INFO,token refreshed
+2026-11-17T01:16:23.423095Z,warehouse,INFO,scheduled cleanup finished
+2026-11-17T01:16:28.872187Z,pricing,INFO,cache refreshed
+2026-11-17T01:18:26.761817Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:18:52.758582Z,range-finder,INFO,GET /health 200
+2026-11-17T01:19:56.821336Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:20:05.860789Z,orders,INFO,slow query sampled: 212ms
+2026-11-17T01:20:35.278078Z,gear-elastic,INFO,scheduled cleanup finished
+2026-11-17T01:20:44.132722Z,identity,INFO,GET /health 200
+2026-11-17T01:21:08.436567Z,orders-postgres,INFO,GET /health 200
+2026-11-17T01:21:30.032105Z,gear-elastic,INFO,GET /health 200
+2026-11-17T01:22:12.026290Z,shipping-quotes,INFO,token refreshed
+2026-11-17T01:22:12.611878Z,session-redis,INFO,slow query sampled: 212ms
+2026-11-17T01:22:39.694505Z,events-stream,INFO,cache refreshed
+2026-11-17T01:23:08.608715Z,pricing,INFO,cache refreshed
+2026-11-17T01:23:11.610816Z,payments-adapter,INFO,scheduled cleanup finished
+2026-11-17T01:23:31.134455Z,orders,INFO,slow query sampled: 212ms
+2026-11-17T01:24:14.344631Z,basket,INFO,cache refreshed
+2026-11-17T01:24:46.505679Z,payments-adapter,INFO,slow query sampled: 212ms
+2026-11-17T01:25:23.494918Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:25:44.235688Z,mobile-api,INFO,slow query sampled: 212ms
+2026-11-17T01:26:04.312158Z,events-stream,INFO,slow query sampled: 212ms
+2026-11-17T01:27:19.618717Z,range-finder,INFO,scheduled cleanup finished
+2026-11-17T01:27:55.897035Z,orders,INFO,GET /health 200
+2026-11-17T01:28:07.815203Z,pricing,INFO,cache refreshed
+2026-11-17T01:28:11.668007Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:28:23.528899Z,fraud-check,INFO,slow query sampled: 212ms
+2026-11-17T01:28:34.683699Z,orders,INFO,token refreshed
+2026-11-17T01:28:56.575858Z,mobile-api,INFO,GET /health 200
+2026-11-17T01:29:18.683540Z,mobile-api,INFO,GET /health 200
+2026-11-17T01:29:59.167719Z,fraud-check,INFO,GET /health 200
+2026-11-17T01:30:39.193848Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:30:43.110364Z,events-stream,INFO,cache refreshed
+2026-11-17T01:30:58.855252Z,payments-adapter,INFO,scheduled cleanup finished
+2026-11-17T01:31:40.905551Z,fraud-check,INFO,scheduled cleanup finished
+2026-11-17T01:32:10.835234Z,warehouse,INFO,scheduled cleanup finished
+2026-11-17T01:32:25.260001Z,notifier,INFO,cache refreshed
+2026-11-17T01:32:26.691524Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:33:07.010913Z,warehouse,INFO,GET /health 200
+2026-11-17T01:33:19.063464Z,pricing,INFO,cache refreshed
+2026-11-17T01:34:26.057011Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:34:39.021561Z,identity,INFO,token refreshed
+2026-11-17T01:34:56.821865Z,events-stream,INFO,cache refreshed
+2026-11-17T01:35:00Z,orders-postgres,FATAL,remaining connection slots are reserved for roles with the SUPERUSER attribute
+2026-11-17T01:35:41.682668Z,www,INFO,GET /health 200
+2026-11-17T01:36:00Z,orders,ERROR,"HikariPool-1 - Connection is not available, request timed out after 30000ms."
+2026-11-17T01:36:00Z,warehouse,ERROR,upstream request timeout reserving stock
+2026-11-17T01:36:07.264348Z,gear-elastic,INFO,GET /health 200
+2026-11-17T01:36:20.738182Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:37:00Z,edge-gateway,WARN,504 from orders after 15.0s
+2026-11-17T01:37:17.144571Z,orders,ERROR,"HikariPool-1 - Connection is not available, request timed out after 30000ms."
+2026-11-17T01:37:30.247372Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:37:48.879711Z,orders-postgres,FATAL,remaining connection slots are reserved for roles with the SUPERUSER attribute
+2026-11-17T01:38:08.141201Z,session-redis,INFO,cache refreshed
+2026-11-17T01:38:15.332088Z,pricing,INFO,cache refreshed
+2026-11-17T01:38:22.974660Z,warehouse,INFO,cache refreshed
+2026-11-17T01:38:27.180704Z,warehouse,ERROR,upstream request timeout reserving stock
+2026-11-17T01:38:35.942109Z,notifier,INFO,slow query sampled: 212ms
+2026-11-17T01:38:50.839054Z,session-redis,INFO,token refreshed
+2026-11-17T01:39:16.953014Z,edge-gateway,WARN,504 from orders after 15.0s
+2026-11-17T01:39:28.204102Z,orders-postgres,FATAL,remaining connection slots are reserved for roles with the SUPERUSER attribute
+2026-11-17T01:40:23.128865Z,notifier,INFO,GET /health 200
+2026-11-17T01:40:24.811645Z,identity,INFO,slow query sampled: 212ms
+2026-11-17T01:40:39.795284Z,warehouse,ERROR,upstream request timeout reserving stock
+2026-11-17T01:40:48.973447Z,edge-gateway,WARN,504 from orders after 15.0s
+2026-11-17T01:40:50.847769Z,orders,ERROR,"HikariPool-1 - Connection is not available, request timed out after 30000ms."
+2026-11-17T01:41:16.983815Z,events-stream,INFO,slow query sampled: 212ms
+2026-11-17T01:41:36.492785Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:41:37.134563Z,edge-gateway,WARN,504 from orders after 15.0s
+2026-11-17T01:41:39.501908Z,range-finder,INFO,token refreshed
+2026-11-17T01:41:49.490318Z,events-stream,INFO,cache refreshed
+2026-11-17T01:41:52.038294Z,warehouse,ERROR,upstream request timeout reserving stock
+2026-11-17T01:42:33.356814Z,range-finder,INFO,cache refreshed
+2026-11-17T01:43:24.903785Z,orders-postgres,FATAL,remaining connection slots are reserved for roles with the SUPERUSER attribute
+2026-11-17T01:43:24.964033Z,mobile-api,INFO,slow query sampled: 212ms
+2026-11-17T01:43:31.238707Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:44:14.193116Z,orders,ERROR,"HikariPool-1 - Connection is not available, request timed out after 30000ms."
+2026-11-17T01:44:22.438231Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:45:14.067415Z,session-redis,INFO,cache refreshed
+2026-11-17T01:46:00.895412Z,mobile-api,INFO,cache refreshed
+2026-11-17T01:46:09.288118Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:46:36.175810Z,basket,INFO,cache refreshed
+2026-11-17T01:46:37.310771Z,events-stream,INFO,cache refreshed
+2026-11-17T01:46:40.236538Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:46:48.332921Z,orders,INFO,cache refreshed
+2026-11-17T01:47:26.648249Z,identity,INFO,cache refreshed
+2026-11-17T01:48:04.610021Z,payments-adapter,INFO,GET /health 200
+2026-11-17T01:48:06.709028Z,session-redis,INFO,slow query sampled: 212ms
+2026-11-17T01:48:12.252590Z,session-redis,INFO,token refreshed
+2026-11-17T01:48:49.041579Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:48:54.301193Z,edge-gateway,INFO,token refreshed
+2026-11-17T01:50:04.615488Z,pricing,INFO,token refreshed
+2026-11-17T01:50:29.003513Z,notifier,INFO,GET /health 200
+2026-11-17T01:51:29.884317Z,events-stream,INFO,token refreshed
+2026-11-17T01:52:48.624393Z,identity,INFO,cache refreshed
+2026-11-17T01:53:01.916216Z,pricing,INFO,cache refreshed
+2026-11-17T01:53:16.948419Z,range-finder,INFO,GET /health 200
+2026-11-17T01:54:01.832830Z,identity,INFO,scheduled cleanup finished
+2026-11-17T01:54:28.978194Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:54:43.135421Z,gear-elastic,INFO,token refreshed
+2026-11-17T01:55:03.171321Z,edge-gateway,INFO,scheduled cleanup finished
+2026-11-17T01:55:03.841030Z,pricing,INFO,cache refreshed
+2026-11-17T01:55:44.861219Z,pricing,INFO,token refreshed
+2026-11-17T01:56:15.013358Z,shipping-quotes,INFO,slow query sampled: 212ms
+2026-11-17T01:56:21.092799Z,events-stream,INFO,token refreshed
+2026-11-17T01:57:18.790741Z,warehouse,INFO,cache refreshed
+2026-11-17T01:58:32.170609Z,edge-gateway,INFO,GET /health 200
+2026-11-17T01:58:34.356009Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:58:39.026548Z,mobile-api,INFO,scheduled cleanup finished
+2026-11-17T01:58:44.151419Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:58:50.097566Z,pricing,INFO,slow query sampled: 212ms

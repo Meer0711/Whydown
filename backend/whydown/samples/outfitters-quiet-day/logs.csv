@@ -1,0 +1,121 @@
+time,service,level,message
+2026-11-17T01:00:00.665281Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:00:31.359975Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:00:36.683790Z,orders,INFO,GET /health 200
+2026-11-17T01:00:41.314028Z,range-finder,INFO,token refreshed
+2026-11-17T01:01:00.938539Z,mobile-api,INFO,slow query sampled: 212ms
+2026-11-17T01:01:42.282089Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:02:07.079285Z,orders,INFO,cache refreshed
+2026-11-17T01:02:22.449862Z,orders,INFO,slow query sampled: 212ms
+2026-11-17T01:02:28.275066Z,edge-gateway,INFO,cache refreshed
+2026-11-17T01:02:29.608512Z,warehouse,INFO,scheduled cleanup finished
+2026-11-17T01:03:16.924509Z,shipping-quotes,INFO,slow query sampled: 212ms
+2026-11-17T01:03:37.138924Z,basket,INFO,slow query sampled: 212ms
+2026-11-17T01:03:37.702650Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:04:38.629055Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:05:19.333809Z,gear-elastic,INFO,slow query sampled: 212ms
+2026-11-17T01:05:56.478134Z,edge-gateway,INFO,token refreshed
+2026-11-17T01:06:50.048393Z,warehouse,INFO,token refreshed
+2026-11-17T01:07:00.999819Z,mobile-api,INFO,scheduled cleanup finished
+2026-11-17T01:07:19.694353Z,edge-gateway,INFO,cache refreshed
+2026-11-17T01:08:32.749526Z,events-stream,INFO,slow query sampled: 212ms
+2026-11-17T01:08:49.009142Z,identity,INFO,scheduled cleanup finished
+2026-11-17T01:09:45.441208Z,pricing,INFO,cache refreshed
+2026-11-17T01:11:02.178604Z,orders,INFO,cache refreshed
+2026-11-17T01:11:43.337998Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:11:47.265908Z,warehouse,INFO,cache refreshed
+2026-11-17T01:14:52.757975Z,range-finder,INFO,GET /health 200
+2026-11-17T01:15:42.682257Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:15:59.010537Z,identity,INFO,GET /health 200
+2026-11-17T01:16:17.543895Z,www,INFO,cache refreshed
+2026-11-17T01:16:26.985716Z,mobile-api,INFO,token refreshed
+2026-11-17T01:16:41.246417Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:17:40.285594Z,warehouse,INFO,slow query sampled: 212ms
+2026-11-17T01:17:45.790931Z,notifier,INFO,GET /health 200
+2026-11-17T01:18:28.249881Z,events-stream,INFO,GET /health 200
+2026-11-17T01:19:33.600755Z,identity,INFO,slow query sampled: 212ms
+2026-11-17T01:20:23.456329Z,basket,INFO,cache refreshed
+2026-11-17T01:21:18.033808Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:22:13.018672Z,identity,INFO,slow query sampled: 212ms
+2026-11-17T01:22:26.813676Z,notifier,INFO,slow query sampled: 212ms
+2026-11-17T01:22:28.205663Z,session-redis,INFO,slow query sampled: 212ms
+2026-11-17T01:22:39.897075Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:22:58.521062Z,range-finder,INFO,token refreshed
+2026-11-17T01:24:04.095940Z,session-redis,INFO,GET /health 200
+2026-11-17T01:24:04.909546Z,www,INFO,token refreshed
+2026-11-17T01:24:23.436081Z,pricing,INFO,slow query sampled: 212ms
+2026-11-17T01:24:23.571450Z,range-finder,INFO,slow query sampled: 212ms
+2026-11-17T01:25:40.832618Z,mobile-api,INFO,scheduled cleanup finished
+2026-11-17T01:25:48.607652Z,orders,INFO,scheduled cleanup finished
+2026-11-17T01:26:17.352670Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:26:47.298960Z,pricing,INFO,scheduled cleanup finished
+2026-11-17T01:27:10.921993Z,edge-gateway,INFO,GET /health 200
+2026-11-17T01:27:31.058855Z,payments-adapter,INFO,scheduled cleanup finished
+2026-11-17T01:28:41.774762Z,edge-gateway,INFO,cache refreshed
+2026-11-17T01:28:54.434130Z,fraud-check,INFO,cache refreshed
+2026-11-17T01:31:22.023475Z,mobile-api,INFO,token refreshed
+2026-11-17T01:31:22.353045Z,fraud-check,INFO,token refreshed
+2026-11-17T01:31:58.891536Z,payments-adapter,INFO,token refreshed
+2026-11-17T01:32:01.858973Z,payments-adapter,INFO,slow query sampled: 212ms
+2026-11-17T01:32:20.831607Z,orders-postgres,INFO,token refreshed
+2026-11-17T01:32:28.897635Z,basket,INFO,GET /health 200
+2026-11-17T01:33:13.919107Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:33:14.921979Z,payments-adapter,INFO,cache refreshed
+2026-11-17T01:33:33.500830Z,pricing,INFO,cache refreshed
+2026-11-17T01:33:45.516677Z,range-finder,INFO,scheduled cleanup finished
+2026-11-17T01:34:06.130761Z,payments-adapter,INFO,scheduled cleanup finished
+2026-11-17T01:35:58.653854Z,basket,INFO,slow query sampled: 212ms
+2026-11-17T01:36:24.224770Z,edge-gateway,INFO,GET /health 200
+2026-11-17T01:36:47.169596Z,identity,INFO,GET /health 200
+2026-11-17T01:36:55.706307Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:36:57.839047Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:37:34.428696Z,gear-elastic,INFO,GET /health 200
+2026-11-17T01:37:54.468026Z,gear-elastic,INFO,GET /health 200
+2026-11-17T01:38:07.151272Z,edge-gateway,INFO,token refreshed
+2026-11-17T01:38:12.843574Z,pricing,INFO,token refreshed
+2026-11-17T01:38:22.859549Z,identity,INFO,scheduled cleanup finished
+2026-11-17T01:39:19.642719Z,www,INFO,slow query sampled: 212ms
+2026-11-17T01:39:47.972815Z,events-stream,INFO,slow query sampled: 212ms
+2026-11-17T01:40:12.860067Z,gear-elastic,INFO,token refreshed
+2026-11-17T01:40:18.307368Z,shipping-quotes,INFO,slow query sampled: 212ms
+2026-11-17T01:40:35.418692Z,mobile-api,INFO,slow query sampled: 212ms
+2026-11-17T01:40:50.013853Z,payments-adapter,INFO,cache refreshed
+2026-11-17T01:41:06.956693Z,notifier,INFO,cache refreshed
+2026-11-17T01:41:30.029892Z,shipping-quotes,INFO,slow query sampled: 212ms
+2026-11-17T01:42:21.354946Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:42:21.635154Z,range-finder,INFO,slow query sampled: 212ms
+2026-11-17T01:43:13.507674Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:43:30.754335Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:43:41.553047Z,shipping-quotes,INFO,cache refreshed
+2026-11-17T01:44:06.160291Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:44:15.042241Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:44:30.695138Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:44:40.722292Z,events-stream,INFO,scheduled cleanup finished
+2026-11-17T01:45:42.117502Z,mobile-api,INFO,cache refreshed
+2026-11-17T01:45:59.217163Z,pricing,INFO,GET /health 200
+2026-11-17T01:46:00.627877Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:46:11.571597Z,orders-postgres,INFO,cache refreshed
+2026-11-17T01:46:52.786440Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:47:22.550432Z,basket,INFO,token refreshed
+2026-11-17T01:47:32.303497Z,orders-postgres,INFO,GET /health 200
+2026-11-17T01:48:14.883402Z,pricing,INFO,cache refreshed
+2026-11-17T01:48:31.129115Z,notifier,INFO,scheduled cleanup finished
+2026-11-17T01:48:54.478928Z,session-redis,INFO,scheduled cleanup finished
+2026-11-17T01:49:19.003275Z,shipping-quotes,INFO,scheduled cleanup finished
+2026-11-17T01:49:52.244045Z,events-stream,INFO,GET /health 200
+2026-11-17T01:49:56.338921Z,pricing,INFO,token refreshed
+2026-11-17T01:50:04.448337Z,edge-gateway,INFO,scheduled cleanup finished
+2026-11-17T01:51:02.647091Z,warehouse,INFO,cache refreshed
+2026-11-17T01:51:09.550151Z,fraud-check,INFO,GET /health 200
+2026-11-17T01:51:38.751860Z,orders-postgres,INFO,scheduled cleanup finished
+2026-11-17T01:52:15.751899Z,orders,INFO,GET /health 200
+2026-11-17T01:52:19.539325Z,notifier,INFO,GET /health 200
+2026-11-17T01:52:22.190728Z,range-finder,INFO,GET /health 200
+2026-11-17T01:52:32.638236Z,basket,INFO,slow query sampled: 212ms
+2026-11-17T01:53:50.215779Z,notifier,INFO,token refreshed
+2026-11-17T01:54:19.793701Z,gear-elastic,INFO,cache refreshed
+2026-11-17T01:56:40.561806Z,gear-elastic,INFO,GET /health 200
+2026-11-17T01:56:51.983714Z,identity,INFO,GET /health 200
+2026-11-17T01:58:12.504333Z,mobile-api,INFO,cache refreshed
+2026-11-17T01:58:21.199797Z,edge-gateway,INFO,slow query sampled: 212ms
+2026-11-17T01:58:33.681000Z,pricing,INFO,cache refreshed
